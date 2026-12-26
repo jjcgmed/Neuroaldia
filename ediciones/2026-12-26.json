@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-26",
+  "posts": [
+    {
+      "key": "10.1001/jama.2026.23982",
+      "kind": "novedad",
+      "topic": "Ictus",
+      "byline": "JAMA · 11 dic 2026",
+      "access": "Resúmenes y puntos clave de CHILL-ART y FOCUS. Sin revisión del texto íntegro ni de los suplementos.",
+      "title": "¿Mejora la recuperación enfriar el cerebro durante la trombectomía?",
+      "lead": "Dos ensayos publicados el mismo día en JAMA dan respuestas distintas. Para interpretar el beneficio hay que mirar qué recibió el grupo control y cómo se midió la discapacidad.",
+      "sections": [
+        [
+          "Dos maneras de probar la misma hipótesis",
+          "La hipótesis es que enfriar de forma selectiva el territorio isquémico durante la reperfusión podría preservar tejido cerebral y mejorar la recuperación funcional. Los dos ensayos midieron la evolución clínica. Por sí solos no demuestran ese mecanismo.",
+          "Ambos aleatorizaron a pacientes en China con oclusión de carótida interna o del segmento M1 de la cerebral media. La evaluación del desenlace fue ciega. La escala de Rankin modificada (mRS) va de 0, sin síntomas, a 6, muerte."
+        ],
+        [
+          "CHILL-ART aisló el efecto de la temperatura",
+          "En 26 centros se asignó a 262 pacientes a recibir 350 ml de suero intraarterial a 4 °C o el mismo volumen a 22–25 °C durante la trombectomía. Completaron el seguimiento 261. El desenlace principal era alcanzar independencia funcional a los 90 días, definida como mRS de 0 a 2. [1]",
+          "La diferencia publicada fue de 14,8 puntos porcentuales a favor del suero frío (IC del 95 % de 2,7 a 26,4). El riesgo relativo ajustado fue 1,36 (IC del 95 % de 1,05 a 1,76). La amplitud del intervalo importa al estimar cuántos pacientes podrían beneficiarse."
+        ],
+        [
+          "FOCUS evaluó añadir el procedimiento",
+          "En 12 centros se comparó la infusión de 490 ml a 4 °C en tres fases con la trombectomía sola. En 258 participantes, el análisis de toda la distribución de la mRS a los 90 días fue inconcluyente. La OR común ajustada fue 1,16 (IC del 95 % de 0,75 a 1,79, p = 0,51). Ese intervalo admite tanto beneficio como perjuicio. [2]"
+        ],
+        [
+          "Qué se pierde al fijar un umbral",
+          "Un paciente que pasa de mRS 4 a 3 necesita menos ayuda, pero sigue fuera de la categoría de independencia. El análisis ordinal de FOCUS conserva la distinción entre ambos estados. El desenlace binario de CHILL-ART los agrupa. Una diferencia de significación entre ensayos tampoco demuestra que sus efectos sean incompatibles.",
+          "También cambiaron el volumen y el comparador. No sabemos si esos cambios explican la discrepancia. En CHILL-ART hubo neumonía en el 42,6 % frente al 37,6 % y hemorragia intracraneal sintomática en el 7,0 % frente al 9,0 %. Son datos descriptivos insuficientes para establecer equivalencia de seguridad. [1]"
+        ]
+      ],
+      "chart": {
+        "title": "Independencia funcional a los 90 días",
+        "rows": [
+          [
+            "Suero a 4 °C · 70 de 128",
+            54.7
+          ],
+          [
+            "Suero a 22–25 °C · 53 de 133",
+            39.8
+          ]
+        ],
+        "caption": "CHILL-ART [1]. Escala de 0 a 100 %. Se conserva la diferencia publicada, calculada antes de redondear los porcentajes."
+      },
+      "take": "Si el beneficio se reproduce frente a la trombectomía habitual, el enfriamiento podría complementar la reperfusión. Antes de incorporarlo de rutina hacen falta una confirmación independiente, una estimación más precisa de los daños y datos de otros sistemas asistenciales.",
+      "refs": [
+        [
+          "Huang ZX y cols. CHILL-ART. JAMA, 2026. DOI 10.1001/jama.2026.23982",
+          "https://doi.org/10.1001/jama.2026.23982"
+        ],
+        [
+          "Che R y cols. FOCUS. JAMA, 2026. DOI 10.1001/jama.2026.23967",
+          "https://doi.org/10.1001/jama.2026.23967"
+        ]
+      ],
+      "slug": "enfriamiento-cerebral-trombectomia",
+      "image": "cerebro.jpg"
+    },
+    {
+      "key": "10.1056/nejm200108023450501",
+      "kind": "clasico",
+      "topic": "Epilepsia",
+      "byline": "NEJM · 2 ago 2001",
+      "access": "Texto completo de Wiebe y ERSET, resumen de la cohorte de De Tisi y recomendaciones del consenso de la ILAE.",
+      "title": "Cirugía temporal. ¿Qué significa quedar libre de crisis?",
+      "lead": "En el ensayo de Wiebe, el 58 % del grupo quirúrgico quedó libre de crisis con alteración de la conciencia. Al contar también las auras, la estimación bajó al 38 %.",
+      "sections": [
+        [
+          "Qué cambió en 2001",
+          "Hasta entonces era difícil separar el efecto de la cirugía de la selección de los candidatos. Wiebe y colaboradores aleatorizaron en un centro canadiense a 80 personas con probable epilepsia temporal unilateral, crisis frecuentes y fracaso de al menos dos fármacos. [1]",
+          "Cuarenta recibieron evaluación quirúrgica inmediata y tratamiento farmacológico. Se operó a 36. Los otros 40 siguieron tratamiento médico optimizado en lista de espera. Se analizaron los grupos según la asignación original. El 64 % citado entre los operados responde a otra pregunta."
+        ],
+        [
+          "Un aura también cuenta",
+          "La estimación acumulada al año sin crisis con alteración de la conciencia fue del 58 % frente al 8 %. La diferencia de 50 puntos equivale a un número necesario a tratar de 2 (IC del 95 % de 1,5 a 3) en esa población y a ese plazo. Al incluir las auras, las estimaciones fueron del 38 % y el 3 %, respectivamente. Ambas comparaciones tuvieron p < 0,001. [1]",
+          "Los autores describieron cuatro efectos adversos quirúrgicos, entre ellos dos deterioros de la memoria verbal con repercusión laboral. Registraron aparte 22 defectos campimétricos asintomáticos. El balance individual incluye estos riesgos aunque disminuyan las crisis."
+        ],
+        [
+          "Qué añadieron los estudios posteriores",
+          "ERSET estudió la cirugía precoz en epilepsia temporal mesial con farmacorresistencia reciente. Durante el segundo año quedaron sin crisis incapacitantes 11 de 15 asignados a cirugía y 0 de 23 a tratamiento médico. El ensayo se cerró por reclutamiento lento con 38 participantes de los 200 previstos. La diferencia en calidad de vida por intención de tratar fue incierta. [2]",
+          "En otra cohorte de 615 adultos con distintas cirugías, la probabilidad estimada de seguir libre de crisis, permitiendo crisis focales con conciencia preservada, fue del 52 % a cinco años y del 47 % a diez. La cohorte carecía de un control médico y era distinta de la de Wiebe. Sus cifras ilustran la posibilidad de recaída a largo plazo. [3]"
+        ],
+        [
+          "La decisión en consulta",
+          "Conviene acordar qué desenlace importa al paciente, aclarar si persisten auras y discutir los riesgos de memoria y campo visual. Un único centro y un año de seguimiento limitan cuánto puede extrapolarse el ensayo original."
+        ]
+      ],
+      "chart": {
+        "title": "Probabilidad estimada al año en el ensayo de Wiebe",
+        "rows": [
+          [
+            "Sin crisis con alteración de conciencia · cirugía",
+            58
+          ],
+          [
+            "Mismo criterio · tratamiento médico",
+            8
+          ],
+          [
+            "Sin ninguna crisis, incluidas las auras · cirugía",
+            38
+          ],
+          [
+            "Mismo criterio · tratamiento médico",
+            3
+          ]
+        ],
+        "caption": "Estimaciones de Kaplan-Meier por intención de tratar [1]. Se asignaron 40 participantes a cada estrategia. Escala de 0 a 100 %."
+      },
+      "take": "Tras fracasar dos pautas bien elegidas, toleradas y utilizadas sin conseguir libertad sostenida de crisis, el consenso de la ILAE respalda ofrecer evaluación quirúrgica temprana en este perfil. La derivación permite estudiar la candidatura. La decisión de operar depende de la localización, los riesgos y las preferencias de la persona. [4]",
+      "refs": [
+        [
+          "Wiebe S y cols. Ensayo de cirugía temporal. NEJM, 2001. DOI 10.1056/NEJM200108023450501",
+          "https://doi.org/10.1056/NEJM200108023450501"
+        ],
+        [
+          "Engel J Jr y cols. ERSET. JAMA, 2012. DOI 10.1001/jama.2012.220",
+          "https://doi.org/10.1001/jama.2012.220"
+        ],
+        [
+          "De Tisi J y cols. Seguimiento tras cirugía. The Lancet, 2011. PMID 22000136",
+          "https://pubmed.ncbi.nlm.nih.gov/22000136/"
+        ],
+        [
+          "Jehi L y cols. Consenso de la ILAE sobre derivación. Epilepsia, 2022",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562030/"
+        ]
+      ],
+      "slug": "cirugia-temporal-libre-de-crisis"
+    },
+    {
+      "key": "10.1212/wnl.0000000000218374",
+      "kind": "novedad",
+      "topic": "Neuromuscular",
+      "byline": "Neurology · 24 dic 2026",
+      "access": "Resumen de PubMed de Warendorf y colaboradores y resúmenes de los estudios de contraste. Fecha de publicación electrónica.",
+      "title": "Una pista metabólica en la polineuropatía axonal criptogénica",
+      "lead": "En personas sin diabetes tipo 2, la insulina en ayunas y dos índices de resistencia a la insulina se asociaron con la polineuropatía. Un tercer índice dio un resultado distinto.",
+      "sections": [
+        [
+          "La pregunta que queda tras el estudio etiológico",
+          "¿Podría la resistencia a la insulina contribuir al daño axonal incluso sin diabetes tipo 2? Warendorf y colaboradores compararon 252 casos de polineuropatía axonal criptogénica con 276 controles en un estudio transversal de casos y controles. [1]",
+          "La mediana de insulina en ayunas fue de 10,0 mUI/l en los casos y de 6,5 mUI/l en los controles. El análisis ajustó, entre otras variables, por edad, sexo, tabaquismo, síndrome metabólico y antecedentes cardiovasculares."
+        ],
+        [
+          "Tres medidas y una discrepancia",
+          "Los autores comunicaron una odds ratio (OR) estandarizada y ajustada de 2,27 para la insulina (IC del 95 % de 1,77 a 2,90). Para HOMA-IR fue de 2,04 (1,61 a 2,57) y para HOMA2, de 2,07 (1,64 a 2,61). El índice de triglicéridos y glucosa, TyG, tuvo una OR de 1,02 (0,84 a 1,25). [1]",
+          "El estudio compara las probabilidades relativas de ser caso según cada marcador. La OR no proporciona un riesgo absoluto de desarrollar neuropatía. Además, las dos medidas HOMA comparten información con la insulina basal, por lo que su concordancia aporta menos que una validación independiente."
+        ],
+        [
+          "Hasta dónde llega el respaldo previo",
+          "Visser y colaboradores hallaron síndrome metabólico en el 55 % de 249 casos de polineuropatía axonal crónica idiopática y en el 34 % de 709 controles. [2] Otro trabajo no detectó una frecuencia significativamente mayor del síndrome frente a controles sanos. [3] Son comparaciones de un conjunto de factores metabólicos, no réplicas directas de la asociación con insulina.",
+          "Las mediciones transversales impiden establecer qué apareció primero. Es plausible que la limitación física modifique el perfil metabólico. El ajuste estadístico tampoco descarta confusión residual. El resumen no permite valorar por completo la selección de los controles ni la comparabilidad de los métodos analíticos."
+        ]
+      ],
+      "take": "Si el vínculo fuera causal, se abriría una vía para estudiar intervenciones metabólicas. Primero habría que demostrar que la alteración precede a la neuropatía y que modificarla mejora desenlaces neurológicos. Estos datos por sí solos no validan un umbral diagnóstico ni justifican tratar una cifra de insulina para frenar la progresión.",
+      "refs": [
+        [
+          "Warendorf JK y cols. Neurology, 2026. DOI 10.1212/WNL.0000000000218374",
+          "https://doi.org/10.1212/WNL.0000000000218374"
+        ],
+        [
+          "Visser NA y cols. Síndrome metabólico y polineuropatía. Diabetes Care, 2013",
+          "https://doi.org/10.2337/dc12-0469"
+        ],
+        [
+          "Síndrome metabólico y esfingolípidos en polineuropatía axonal idiopática. PLOS ONE, 2017",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5256922/"
+        ],
+        [
+          "Registro de Warendorf y cols. en PubMed · PMID 43240053",
+          "https://pubmed.ncbi.nlm.nih.gov/43240053/"
+        ]
+      ],
+      "slug": "insulina-polineuropatia-axonal"
+    },
+    {
+      "key": "curso-san-servolo-2027",
+      "kind": "formacion",
+      "topic": "Epilepsia",
+      "byline": "San Servolo · 19–30 jul 2027",
+      "access": "Convocatoria oficial de la ILAE consultada el 26 de diciembre de 2026.",
+      "title": "Cirugía de la epilepsia en San Servolo",
+      "lead": "Curso avanzado en Venecia sobre selección de candidatos, vídeo-EEG y planificación quirúrgica. La convocatoria incluye becas y un proyecto en grupos pequeños.",
+      "status": "Solicitudes hasta el 15 de enero de 2027",
+      "until": "2027-01-15",
+      "cost": "3.500–3.900 €",
+      "format": "Presencial · Venecia",
+      "sections": [
+        [
+          "Qué se trabaja",
+          "La 23.ª edición del curso avanzado de San Servolo se celebra del 19 al 30 de julio de 2027. Combina discusión de casos y sesiones prácticas con el diseño de un proyecto de investigación tutorizado. Este año presta especial atención a los programas de cirugía en entornos con recursos limitados."
+        ],
+        [
+          "A quién puede servir",
+          "Está dirigido a neurología, neuropediatría, neurofisiología, neurocirugía, neurorradiología e investigación clínica. Aborda cómo integrar la semiología, el vídeo-EEG y la imagen, cuándo estudiar de forma invasiva y qué alternativas resectivas y no resectivas considerar."
+        ],
+        [
+          "Coste y becas",
+          "El precio con IVA es de 3.500 € en habitación compartida o 3.900 € en individual. Incluye 11 noches de alojamiento, pensión completa y pausas de café. Hay un número limitado de becas para inscripción y gastos locales. El viaje queda fuera de las becas."
+        ],
+        [
+          "Solicitud",
+          "La ficha de la ILAE enlaza los formularios de solicitud y pide remitirlos a epilepsysummercourse@univiu.org, a la atención de Valentina Guarino. El plazo indicado es el 15 de enero de 2027. La convocatoria consultada no confirma plazas restantes, idioma de docencia ni créditos. [1]"
+        ]
+      ],
+      "take": "Resulta especialmente pertinente para quien deba decidir qué datos faltan antes de plantear una evaluación invasiva. Si necesitas financiación, confirma las condiciones de la beca y la admisión antes de contratar el viaje.",
+      "refs": [
+        [
+          "ILAE · 23rd San Servolo Advanced Epilepsy Course. Programa, solicitud y becas",
+          "https://www.ilae.org/congresses/23rd-san-servolo-advanced-epilepsy-course"
+        ]
+      ],
+      "slug": "san-servolo-epilepsia-2027"
+    },
+    {
+      "key": "curso-uab-neuroinmunologia-20",
+      "kind": "formacion",
+      "topic": "Neuroinmunología",
+      "byline": "UAB y Cemcat · feb 2027–feb 2028",
+      "access": "Fichas de la UAB, Cemcat y el campus del máster consultadas el 26 de diciembre de 2026.",
+      "title": "Máster de Formación Permanente en Neuroinmunología",
+      "lead": "La 20.ª edición ofrece 60 ECTS en línea. Las tres fuentes oficiales coinciden en el mes de inicio y difieren en el día.",
+      "status": "Inicio en febrero de 2027 por confirmar",
+      "until": "2027-02-21",
+      "cost": "3.960 €",
+      "format": "En línea · 60 ECTS",
+      "sections": [
+        [
+          "Qué titulación ofrece",
+          "Es un título propio de formación permanente de la Universitat Autònoma de Barcelona. Se ofertan 60 plazas. La UAB indica un 68 % de docencia en castellano y un 32 % en inglés. La matrícula publicada es de 3.960 €. [1]"
+        ],
+        [
+          "Programa y destinatarios",
+          "El programa se orienta a neurólogos, residentes y otros profesionales con titulación universitaria. Incluye esclerosis múltiple, enfermedades neuromusculares de base inmunitaria y manifestaciones neurológicas de enfermedades autoinmunes sistémicas. Se completa con un trabajo final tutorizado. [2, 3]"
+        ],
+        [
+          "Tres fechas para el inicio",
+          "La UAB indica el 15 de febrero de 2027, Cemcat el 17 y el campus docente el 23. UAB y Cemcat sitúan el final el 28 de febrero de 2028. El día de inicio queda pendiente de aclaración. [1–3]"
+        ],
+        [
+          "Matrícula y documentación",
+          "La web de inscripción ofrece un formulario. Exige presentar la documentación personalmente o enviarla por correo postal certificado antes del 22 de febrero de 2027. Ese requisito documental no confirma el último día de solicitud. Tampoco se ha podido comprobar cuántas plazas siguen disponibles. [4]"
+        ]
+      ],
+      "take": "Puede interesar si buscas una revisión estructurada de la neuroinmunología más allá de la esclerosis múltiple. Antes de reservar tiempo o formalizar la matrícula, confirma el calendario con la coordinación y comprueba que un título propio cubre tu objetivo académico.",
+      "refs": [
+        [
+          "Universitat Autònoma de Barcelona · Ficha académica",
+          "https://www.uab.cat/web/master-en-neuroinmunologia/informacion-general-1206597472083.html/param1-2211_es/"
+        ],
+        [
+          "Cemcat · Calendario y destinatarios",
+          "https://cem-cat.org/en/corse/master-neuroimmunology"
+        ],
+        [
+          "iNeuroCampus · Programa de la 20.ª edición",
+          "https://www.ineurocampus.com/nuestras-formaciones/master-en-neuroinmunologia-20-edicion"
+        ],
+        [
+          "iNeuroCampus · Formulario, requisitos y documentos",
+          "https://www.ineurocampus.com/inscripcion/master-en-neuroinmunologia-20-edicion"
+        ]
+      ],
+      "slug": "master-neuroinmunologia-uab-2027"
+    }
+  ]
+}
