@@ -8,7 +8,7 @@ function matchesSource(key,href){
   }catch{return false}
 }
 function validate(e){
-  if(!day(e?.date)||!Array.isArray(e.posts)||e.posts.length<3||e.posts.length>12)return 'Se requieren de 3 a 12 entradas y fecha ISO.';
+  if(!day(e?.date)||!Array.isArray(e.posts)||e.posts.length<3||e.posts.length>16)return 'Se requieren de 3 a 16 entradas y fecha ISO.';
   const seen=new Set();
   for(let p of e.posts){
     if(!['novedad','clasico','formacion'].includes(p?.kind)||!txt(p.key,5,220)||p.key!==p.key.toLowerCase()||!/^([a-z0-9._():/-]+)$/.test(p.key)||seen.has(p.key))return 'Categoría o clave duplicada o no válida.';

@@ -2,6 +2,179 @@
   "date": "2026-12-27",
   "posts": [
     {
+      "key": "pmid-43191932",
+      "slug": "eeg-puntas-interictales-frecuencia-crisis",
+      "kind": "novedad",
+      "topic": "Epilepsia y EEG",
+      "title": "¿Se puede estimar la frecuencia de crisis contando puntas en un EEG rutinario?",
+      "byline": "Conrad y cols. · Neurology · 15 dic 2026",
+      "access": "Resúmenes en PubMed de Conrad y cols. [1] y del estudio prequirúrgico de 2005 [2]; ficha de Neurology. Sin texto completo.",
+      "lead": "En más de 3.000 personas con epilepsia, la tasa de descargas interictales y la frecuencia de crisis se relacionaron de forma débil. La asociación fue más marcada en epilepsias generalizadas.",
+      "sections": [
+        [
+          "La pregunta que importa en consulta",
+          "La hipótesis era que las puntas por hora del EEG pudieran aportar información cuantitativa sobre la carga clínica de crisis. El objetivo principal fue estimar su correlación con las crisis mensuales, globalmente y por síndrome."
+        ],
+        [
+          "Diseño y mediciones [1]",
+          "Cohorte retrospectiva de 3.245 pacientes con 3.614 EEG rutinarios ambulatorios y seguimiento clínico mediano de 2,8 años. SpikeNet2 identificó descargas y modelos de lenguaje validados extrajeron frecuencia de crisis y subtipo de las notas clínicas. Se compararon las tasas mediante correlación de Spearman."
+        ],
+        [
+          "Qué magnitud tuvo la relación [1]",
+          "La correlación global fue ρ = 0,11 (IC del 95 % de 0,07 a 0,14). En epilepsia generalizada (625 personas) fue 0,23 (0,15 a 0,30), en temporal (834) 0,12 (0,05 a 0,19) y en frontal (263) 0,11 (−0,01 a 0,23). La incertidumbre en el grupo frontal impide excluir una relación pequeña. No son riesgos absolutos ni razones de riesgo: el desenlace se midió como correlación."
+        ],
+        [
+          "Una comparación útil [2]",
+          "Un trabajo de 2005 analizó 303 candidatos a cirugía con epilepsia temporal medial refractaria mediante muestras de EEG visuales. La mediana era de 15 descargas/hora y cuatro crisis/mes. Mayor frecuencia de crisis y duración de enfermedad se asociaron de manera independiente con más descargas. La dirección concuerda para la epilepsia temporal, aunque esa población seleccionada y su muestreo son distintos."
+        ],
+        [
+          "Qué falta demostrar",
+          "La mayoría solo disponía de un EEG: no se pudo comprobar si una reducción de puntas en una misma persona precede a una reducción de crisis. El sueño, duración del registro y tratamiento pueden variar entre pacientes. Las crisis documentadas por anamnesis pueden estar infracontadas. No se evaluó eficacia o seguridad de una estrategia de tratamiento guiada por puntas."
+        ]
+      ],
+      "take": "En pacientes con epilepsia establecida, cuantificar puntas puede complementar la descripción electroclínica si se interpreta según síndrome y contexto del registro. La correlación grupal es demasiado baja para traducir una tasa de puntas en un número fiable de crisis o modificar tratamiento únicamente por ella.",
+      "refs": [
+        [
+          "1. Conrad y cols. Association Between Interictal Spike Rate and Seizure Frequency in Outpatients With Epilepsy. Neurology, 2026",
+          "https://pubmed.ncbi.nlm.nih.gov/43191932/"
+        ],
+        [
+          "2. Spike frequency is dependent on epilepsy duration and seizure frequency in temporal lobe epilepsy. 2005",
+          "https://pubmed.ncbi.nlm.nih.gov/16338679/"
+        ]
+      ]
+    },
+    {
+      "key": "10.1093/brain/awag452",
+      "slug": "epstein-barr-adn-antes-esclerosis-multiple",
+      "kind": "novedad",
+      "topic": "Neuroinmunología",
+      "title": "ADN de Epstein-Barr detectable años antes del diagnóstico de esclerosis múltiple",
+      "byline": "Ygonia y cols. · Brain · 23 dic 2026",
+      "access": "Resumen de Brain [1] y resumen en PubMed de Bjornevik y cols. [2]. No se revisaron protocolos ni datos individuales.",
+      "lead": "Una investigación en UK Biobank explora si la detección de material genético del virus en sangre precede al diagnóstico. El marcador aporta una perspectiva diferente a los anticuerpos frente a Epstein-Barr.",
+      "sections": [
+        [
+          "De la exposición a la persistencia",
+          "Los anticuerpos informan de exposición y respuesta inmunitaria. La pregunta de Ygonia y colaboradores fue si la detección de ADN viral mediante secuenciación genómica ya distinguía a quienes recibirían un diagnóstico de esclerosis múltiple años después."
+        ],
+        [
+          "Estudio dentro de una cohorte [1]",
+          "Se emparejaron 2.038 casos (459 incidentes y 1.579 prevalentes) con 20.380 controles por características demográficas y disponibilidad de datos proteómicos. El seguimiento mediano de UK Biobank fue 14,1 años. Se consideró positividad al detectar al menos una lectura de secuenciación alineada con el virus. El desenlace principal era enfermedad incidente."
+        ],
+        [
+          "Resultados [1]",
+          "En los 459 casos incidentes, cuyas muestras precedían al diagnóstico una mediana de 6,3 años, el ADN era detectable en el 20,0 % frente al 13,5 % de controles emparejados (4.590 según el emparejamiento 1:10). La diferencia es de 6,5 puntos porcentuales en detección, no en riesgo absoluto de desarrollar enfermedad. OR ajustada 1,52 (IC del 95 % de 1,18 a 1,96). En la cohorte completa de 397.906 personas, el HR fue 1,37 (1,09 a 1,72).",
+          "En enfermedad ya conocida la OR fue 1,07 (0,93 a 1,24). El análisis transversal de exposición a interferón beta mostró menor detección (OR 0,47; 0,22 a 0,92). El resumen no aporta riesgos acumulados por exposición ni permite atribuir ese resultado al fármaco."
+        ],
+        [
+          "La pieza histórica del rompecabezas [2]",
+          "Bjornevik y colaboradores estudiaron más de diez millones de militares estadounidenses y 955 diagnósticos de esclerosis múltiple. Describieron un aumento aproximado de 32 veces del riesgo tras la infección por Epstein-Barr. Esa pregunta trataba sobre adquirir la infección, mientras que el estudio de 2026 estudia detectar ADN viral en una población en gran medida expuesta. Las estimaciones no son directamente comparables."
+        ],
+        [
+          "Limitaciones de la detección",
+          "Una sola lectura viral no equivale por sí misma a reactivación clínicamente relevante. Persisten confusión residual y sesgo de selección de UK Biobank. La temporalidad ayuda a formular mecanismos, pero no descarta cambios inmunitarios prodrómicos. No hubo intervención ni estimaciones de sus daños."
+        ]
+      ],
+      "take": "Los resultados justifican investigar si la persistencia viral ofrece información adicional a la serología y si puede servir para seleccionar participantes de ensayos. No validan un cribado poblacional mediante ADN de Epstein-Barr ni prueban que tratar esa detección prevenga esclerosis múltiple.",
+      "refs": [
+        [
+          "1. Ygonia y cols. Pre-diagnostic Epstein-Barr virus DNA detection and risk of multiple sclerosis. Brain, 2026",
+          "https://doi.org/10.1093/brain/awag452"
+        ],
+        [
+          "2. Bjornevik y cols. Longitudinal analysis reveals high prevalence of Epstein-Barr virus associated with multiple sclerosis. Science, 2022",
+          "https://pubmed.ncbi.nlm.nih.gov/35025605/"
+        ]
+      ]
+    },
+    {
+      "key": "10.1001/jamaneurol.2026.4835",
+      "slug": "aqp4-serorreversion-riesgo-brotes-nmosd",
+      "kind": "novedad",
+      "topic": "Neuroinmunología",
+      "title": "Neuromielitis óptica: ¿qué significa que los anticuerpos AQP4-IgG se negativicen?",
+      "byline": "Ohn y cols. · JAMA Neurology · 21 dic 2026",
+      "access": "Resumen de la revista [1] y resumen del análisis longitudinal de laboratorio [2]. No se consultaron detalles del modelo ni tratamientos por subgrupo.",
+      "lead": "La serorreversión se asoció con menor frecuencia de recaídas en una cohorte coreana seguida durante una mediana de nueve años. La negativización persistente puede aportar información pronóstica, pero no garantiza ausencia de brotes.",
+      "sections": [
+        [
+          "Pregunta y población [1]",
+          "El estudio examinó si pasar de positivo a negativo para AQP4-IgG identificaba menor actividad del trastorno del espectro de neuromielitis óptica. Incluyó 465 personas inicialmente positivas de 13 hospitales terciarios coreanos, con 1.925 determinaciones y seguimiento mediano de 9,1 años. Se comparó el tiempo hasta recaída entre serorreversión y positividad persistente ajustando factores clínicos y terapéuticos."
+        ],
+        [
+          "Menor riesgo instantáneo [1]",
+          "Negativizaron 131/465 (28,2 %), una mediana de 5,1 años tras comienzo de enfermedad. Frente a los 334 restantes, el HR ajustado de recaída fue 0,27 (IC del 95 % de 0,17 a 0,43). El resumen no aporta el riesgo acumulado de recaída por grupo; por ello no se puede traducir el HR en una diferencia absoluta de probabilidad."
+        ],
+        [
+          "La negativización puede revertir [1]",
+          "De 100 pacientes con determinaciones posteriores a la negativización, 59 siguieron negativos y 41 volvieron a ser positivos. El grupo persistentemente negativo tuvo un HR ajustado de 0,20 (0,08 a 0,50), y quienes volvieron a positivizar, 0,46 (0,24 a 0,89), comparados con quienes nunca negativizaron."
+        ],
+        [
+          "El contraste de un laboratorio de referencia [2]",
+          "En otro análisis retrospectivo, 103 de 933 personas inicialmente positivas (11 %) negativizaron. De 62 reevaluadas tras el cambio, la mitad volvió a tener anticuerpos detectables. Cinco sufrieron ataques a pesar de la negativización. Su muestra procede del laboratorio y no tiene la misma selección clínica ni periodicidad de pruebas. Los dos estudios apoyan la posibilidad de fluctuación, con distinta frecuencia observada."
+        ],
+        [
+          "Qué condiciona su interpretación",
+          "Tratamientos inmunológicos, nivel inicial de anticuerpo, intervalo entre pruebas y selección de pacientes pueden influir en negativización y recaídas. La confusión por tratamiento es especialmente relevante. No se aleatorizó mantener frente a retirar medicación y no se aportan daños de una estrategia basada en serología."
+        ]
+      ],
+      "take": "En personas con NMOSD y AQP4-IgG previamente positivo, una negativización sostenida puede ser un dato pronóstico complementario si se integra en la evolución clínica, tipo de ensayo y tratamiento. No justifica suspender inmunoterapia por sí sola ni descartar un brote cuando la clínica lo sugiere.",
+      "refs": [
+        [
+          "1. Ohn y cols. Seroreversion of Aquaporin-4 Immunoglobulin G and Relapse Risk in Neuromyelitis Optica Spectrum Disorder. JAMA Neurol, 2026",
+          "https://doi.org/10.1001/jamaneurol.2026.4835"
+        ],
+        [
+          "2. Alterations in Aquaporin-4-IgG Serostatus in 986 Patients: A Laboratory-Based Longitudinal Analysis. Ann Neurol, 2023",
+          "https://pubmed.ncbi.nlm.nih.gov/37314750/"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-43188737",
+      "slug": "melatonina-sueno-rem-fenoconversion",
+      "kind": "novedad",
+      "topic": "Sueño y movimiento",
+      "title": "Trastorno de conducta del sueño REM: melatonina y riesgo de fenoconversión",
+      "byline": "Wang y cols. · Brain · 15 dic 2026",
+      "access": "Resumen en PubMed de Wang y cols. [1] y resumen de la cohorte multicéntrica de Postuma y cols. [2]. No se revisaron suplementos.",
+      "lead": "Una cohorte de 194 pacientes observó menor tasa instantánea de conversión a una sinucleinopatía clínica durante exposición a melatonina. Es una señal que requiere ensayo aleatorizado.",
+      "sections": [
+        [
+          "La pregunta",
+          "La melatonina se emplea para síntomas del trastorno de conducta del sueño REM aislado. Los autores examinaron si su uso se asociaba también con retraso en el diagnóstico clínico de parkinsonismo o demencia relacionada con sinucleína."
+        ],
+        [
+          "Cómo se estudió [1]",
+          "Cohorte unicéntrica de 194 personas con diagnóstico confirmado por videopolisomnografía; edad media 66,2 años. El seguimiento mediano fue 5,5 años. La exposición se actualizó con las prescripciones registradas prospectivamente y se comparó el tiempo hasta fenoconversión durante periodos de uso y no uso mediante modelos de Cox."
+        ],
+        [
+          "Resultados [1]",
+          "Convirtieron 59/194 (30,4 %), incluyendo 28 diagnósticos de Parkinson, 26 de demencia con cuerpos de Lewy y cinco de atrofia multisistémica. El HR ajustado durante exposición fue 0,53 (IC del 95 % de 0,30 a 0,94). El análisis exploratorio por dosis obtuvo un HR de 0,90 por cada miligramo adicional (0,84 a 0,98). Las asociaciones secundarias con marcadores longitudinales no superaron la corrección por comparaciones múltiples. No se publicaron riesgos absolutos por exposición en el resumen."
+        ],
+        [
+          "Riesgo basal en otra cohorte [2]",
+          "Postuma y colaboradores siguieron 1.280 pacientes en distintos centros; observaron una conversión anual global de 6,3 % y estimaron un 73,5 % acumulado a los 12 años. Es un estudio de historia natural que ayuda a comprender el riesgo de esta población; no compara de manera aleatorizada melatonina frente a placebo."
+        ],
+        [
+          "Por qué no permite afirmar neuroprotección",
+          "El uso del fármaco puede depender de gravedad de síntomas, recursos, acceso al seguimiento o comorbilidad. Los modelos temporales y análisis de sensibilidad reducen algunos sesgos, pero persisten confusión por indicación y posible causalidad inversa. La exposición prescrita no prueba adherencia; no se detallan daños comparativos en el resumen."
+        ]
+      ],
+      "take": "El estudio plantea una hipótesis de modificación de enfermedad que merece evaluación prospectiva y aleatorizada. No demuestra que la melatonina prevenga Parkinson o demencia con cuerpos de Lewy ni permite inferir una dosis neuroprotectora.",
+      "refs": [
+        [
+          "1. Wang y cols. Association of melatonin use with phenoconversion in isolated REM sleep behaviour disorder. Brain, 2026",
+          "https://pubmed.ncbi.nlm.nih.gov/43188737/"
+        ],
+        [
+          "2. Postuma y cols. Risk and predictors of dementia and parkinsonism in idiopathic REM sleep behaviour disorder. Brain, 2019",
+          "https://pubmed.ncbi.nlm.nih.gov/30789229/"
+        ]
+      ]
+    },
+    {
       "key": "pmid-43186682",
       "slug": "huntington-amt-130-controles-externos",
       "kind": "novedad",
@@ -54,6 +227,260 @@
         [
           "4. GENERATION HD1. Apéndice de resultados, página 25",
           "https://www.nejm.org/doi/suppl/10.1056/NEJMc2300400/suppl_file/nejmc2300400_appendix.pdf#page=25"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-27509100",
+      "slug": "mgtx-timectomia-miastenia-generalizada",
+      "kind": "clasico",
+      "topic": "Neuromuscular",
+      "title": "MGTX: la timectomía que redujo discapacidad y necesidad de corticoides en miastenia",
+      "byline": "Wolfe y cols. · New England Journal of Medicine · 11 ago 2016",
+      "access": "Resumen y fragmentos de resultados del original [1, 2], resumen de la extensión [3] y recomendación AAN [4].",
+      "lead": "Un ensayo de tres años convirtió una práctica de larga tradición en una intervención con beneficio cuantificado para una población concreta de miastenia gravis.",
+      "sections": [
+        [
+          "Por qué hizo falta un ensayo",
+          "La timectomía se utilizaba desde décadas antes en miastenia, con evidencia comparativa limitada fuera del timoma. MGTX preguntó si añadir cirugía a un esquema de prednisona reducía simultáneamente la gravedad de enfermedad y la exposición a inmunosupresión."
+        ],
+        [
+          "Quién participó [1]",
+          "En 36 centros se aleatorizaron 126 personas de 18 a 65 años con miastenia generalizada no timomatosa de menos de cinco años de evolución, anticuerpos contra el receptor de acetilcolina y clases MGFA II a IV. Se comparó timectomía transesternal extendida más prednisona frente a prednisona sola. La evaluación clínica fue ciega y duró 36 meses."
+        ],
+        [
+          "Dos objetivos primarios y sus efectos [1, 2]",
+          "La media temporal de la puntuación QMG fue de 6,15 con cirugía frente a 8,99 con prednisona sola (diferencia estimada de 2,85 puntos; IC del 99,5 % de 0,47 a 5,22). La dosis media ponderada de prednisona en días alternos fue de 44 frente a 60 mg (diferencia de 16 mg; IC del 95 % de 7 a 25). Son desenlaces continuos, sin riesgos relativos aplicables a esas diferencias.",
+          "El ingreso por exacerbación fue menos frecuente (9 % frente a 37 %, diferencia de 28 puntos porcentuales) y el uso de azatioprina también (17 % frente a 48 %). El número de participantes con complicaciones relacionadas con tratamiento no difirió significativamente. El material leído no detalla los denominadores de estos porcentajes ni sus intervalos."
+        ],
+        [
+          "Persistencia del efecto [3]",
+          "La extensión siguió hasta cinco años a 68 de los 111 que completaron el ensayo de tres años. Completaron la evaluación final 50. La media temporal de QMG fue 5,47 frente a 9,34 y la dosis media de prednisona en días alternos 24 frente a 48 mg. La selección de quienes aceptaron continuar limita la extrapolación."
+        ],
+        [
+          "De los datos a la recomendación [4]",
+          "En 2020 la AAN aconsejó discutir la timectomía con pacientes con miastenia generalizada AChR positiva. La diferencia absoluta de probabilidad de estado de manifestaciones mínimas a 36 meses estimada en su revisión fue 20 puntos porcentuales (IC del 95 % de 1,6 a 37). Reconoció incertidumbre al extrapolar la vía transesternal a técnicas mínimamente invasivas.",
+          "La intervención no podía enmascararse para el paciente y los criterios del ensayo excluyen otras poblaciones, como miastenia ocular aislada o MuSK positiva. La comparación tampoco aborda directamente tratamientos biológicos actuales."
+        ]
+      ],
+      "take": "El ensayo respalda discutir tempranamente timectomía en personas con miastenia generalizada no timomatosa, AChR positiva y características próximas a las estudiadas, valorando riesgo quirúrgico y alternativas. No demuestra el mismo beneficio en todos los subtipos o técnicas quirúrgicas.",
+      "refs": [
+        [
+          "1. Wolfe y cols. Randomized Trial of Thymectomy in Myasthenia Gravis. NEJM, 2016",
+          "https://pubmed.ncbi.nlm.nih.gov/27509100/"
+        ],
+        [
+          "2. MGTX. Texto original disponible en PMC",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5189669/"
+        ],
+        [
+          "3. Extensión a cinco años de MGTX. Lancet Neurol, 2019",
+          "https://pubmed.ncbi.nlm.nih.gov/30692052/"
+        ],
+        [
+          "4. AAN Practice advisory: Thymectomy for myasthenia gravis, 2020",
+          "https://pubmed.ncbi.nlm.nih.gov/32213645/"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-29171821",
+      "slug": "strive-erenumab-migrana-episodica",
+      "kind": "clasico",
+      "topic": "Cefaleas",
+      "title": "STRIVE: cuando bloquear el receptor de CGRP cambió la prevención de la migraña",
+      "byline": "Goadsby y cols. · New England Journal of Medicine · 30 nov 2017",
+      "access": "Resumen y tabla 2 de STRIVE [1, 2]; resumen del ensayo ARISE [3]; advertencia de seguridad de ficha técnica EMA [4].",
+      "lead": "El ensayo de fase 3 mostró que erenumab reducía los días de migraña episódica y aumentaba las posibilidades de una respuesta del 50 %. La magnitud absoluta ayuda a interpretar qué supone el avance.",
+      "sections": [
+        [
+          "Pregunta del ensayo",
+          "El bloqueo de la señal del CGRP ofrecía una vía específica de tratamiento preventivo. STRIVE evaluó si erenumab reducía la carga mensual de migraña episódica en comparación con placebo."
+        ],
+        [
+          "Diseño [1]",
+          "Se aleatorizaron 955 participantes a placebo (319), erenumab 70 mg (317) o 140 mg (319) por vía subcutánea mensual durante seis meses, con enmascaramiento. El objetivo principal fue el cambio de días de migraña al mes entre basal y meses 4 a 6. La media basal era de 8,3 días."
+        ],
+        [
+          "Cuántos respondieron [1, 2]",
+          "Los días mensuales se redujeron en 1,8 con placebo, 3,2 con 70 mg y 3,7 con 140 mg. Las diferencias respecto a placebo fueron 1,4 y 1,9 días adicionales al mes. En la población de eficacia, alcanzaron una reducción de al menos el 50 % 84/316 (26,6 %) con placebo, 135/312 (43,3 %) con 70 mg y 159/318 (50,0 %) con 140 mg.",
+          "Las diferencias absolutas fueron de 16,7 y 23,4 puntos porcentuales. Las OR publicadas frente a placebo fueron 2,13 (IC del 95 % de 1,52 a 2,98) y 2,81 (2,01 a 3,94), respectivamente. El perfil global de eventos adversos fue similar en seis meses."
+        ],
+        [
+          "Replicación a tres meses [3]",
+          "ARISE aleatorizó a 577 adultos y analizó eficacia en 570. La diferencia en días mensuales con 70 mg frente a placebo fue de −1,0 (IC del 95 % de −1,6 a −0,5). Respondieron el 39,7 % y 29,5 %, respectivamente (OR de 1,59; 1,12 a 2,27). La duración y población difieren, por lo que la magnitud no tiene por qué coincidir con STRIVE."
+        ],
+        [
+          "Más allá de la publicación inicial [4]",
+          "La ficha europea advierte de estreñimiento, incluidos casos graves en farmacovigilancia. Un ensayo de seis meses no caracteriza bien acontecimientos infrecuentes y no compara el fármaco con todas las demás alternativas preventivas. El estudio fue financiado por Amgen y Novartis. La respuesta media tampoco identifica a quién responderá."
+        ]
+      ],
+      "chart": {
+        "title": "Reducción de al menos el 50 % en días de migraña",
+        "rows": [
+          [
+            "Placebo",
+            26.6
+          ],
+          [
+            "Erenumab 70 mg",
+            43.3
+          ],
+          [
+            "Erenumab 140 mg",
+            50
+          ]
+        ],
+        "caption": "STRIVE, tabla 2 [2]. Meses 4–6. Respuesta en 84/316, 135/312 y 159/318, respectivamente."
+      },
+      "take": "STRIVE permite estimar expectativas de beneficio en migraña episódica similar a la población estudiada. La selección de prevención debe incorporar contraindicaciones, carga funcional, otras opciones y seguridad. No se demostró superioridad sobre todos los preventivos ni que 140 mg sea óptimo para cada persona.",
+      "refs": [
+        [
+          "1. Goadsby y cols. A Controlled Trial of Erenumab for Episodic Migraine. NEJM, 2017",
+          "https://pubmed.ncbi.nlm.nih.gov/29171821/"
+        ],
+        [
+          "2. STRIVE, tabla 2. NEJM",
+          "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1705848?articleTools=true#page=5"
+        ],
+        [
+          "3. Dodick y cols. ARISE: A Phase 3 randomized trial of erenumab for episodic migraine. Cephalalgia, 2018",
+          "https://pubmed.ncbi.nlm.nih.gov/29471679/"
+        ],
+        [
+          "4. EMA. Aimovig, ficha técnica en español",
+          "https://www.ema.europa.eu/es/documents/product-information/aimovig-epar-product-information_es.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-31774955",
+      "slug": "esett-estatus-epileptico-segunda-linea",
+      "kind": "clasico",
+      "topic": "Urgencias neurológicas",
+      "title": "ESETT: tres fármacos antiepilépticos, ¿cuál detiene mejor el estatus convulsivo?",
+      "byline": "Kapur y cols. · New England Journal of Medicine · 28 nov 2019",
+      "access": "Resumen y fragmentos de resultados NEJM [1, 2] y resumen del análisis por edad [3].",
+      "lead": "Cuando fallan las benzodiazepinas, levetiracetam, fosfenitoína y valproato consiguieron el desenlace clínico de ESETT en alrededor de la mitad de los pacientes. La comparación tiene matices diagnósticos y estadísticos.",
+      "sections": [
+        [
+          "Una incertidumbre de urgencias",
+          "La elección de segunda línea se apoyaba en tradiciones locales y evidencia limitada. ESETT preguntó qué fármaco intravenoso conseguía más respuestas tras benzodiazepinas en estatus convulsivo persistente."
+        ],
+        [
+          "Diseño y desenlace [1, 2]",
+          "Ensayo doble ciego de aleatorización adaptativa en niños y adultos. La muestra principal de 384 pacientes se repartió entre levetiracetam (145), fosfenitoína (118) y valproato (121). El éxito exigía ausencia de crisis clínicamente visibles, mejoría de consciencia y falta de necesidad de medicación adicional a los 60 minutos desde comienzo de infusión."
+        ],
+        [
+          "Resultados [2]",
+          "Alcanzaron éxito 68/145 con levetiracetam (47 %, intervalo de credibilidad del 95 % de 39 a 55), 53/118 con fosfenitoína (45 %, 36 a 54) y 56/121 con valproato (46 %, 38 a 55). Las diferencias puntuales máximas rondaron dos puntos porcentuales; el análisis bayesiano no identificó un vencedor y el ensayo se detuvo por futilidad según una regla prevista. No se planteó como ensayo de equivalencia."
+        ],
+        [
+          "Seguridad y análisis adicional [1, 3]",
+          "Hubo más hipotensión e intubaciones numéricamente con fosfenitoína y más muertes con levetiracetam, sin diferencias concluyentes. No se verificaron los recuentos exactos de daños en el material consultado.",
+          "El análisis tras ampliar el reclutamiento infantil incluyó 462 personas únicas: 225 menores, 186 adultos y 51 mayores de 65 años. No detectó diferencias claras de eficacia dentro de cada edad. Para los mayores, los intervalos de credibilidad fueron especialmente amplios (por ejemplo, valproato 47 %, de 25 a 70). El estudio comparte pacientes con ESETT; no constituye replicación independiente."
+        ],
+        [
+          "Límites de la definición",
+          "Alrededor del 10 % de participantes recibió posteriormente diagnóstico de crisis psicógenas. Además, la recuperación de consciencia puede retrasarse por estado postictal o sedación. El desenlace clínico no es una medición directa de desaparición electrográfica, y las cifras no se extrapolan automáticamente a estatus no convulsivo."
+        ]
+      ],
+      "chart": {
+        "title": "Éxito clínico a los 60 minutos",
+        "rows": [
+          [
+            "Levetiracetam",
+            47
+          ],
+          [
+            "Fosfenitoína",
+            45
+          ],
+          [
+            "Valproato",
+            46
+          ]
+        ],
+        "caption": "ESETT [2]. Resultados en 68/145, 53/118 y 56/121 participantes. Intervalos de credibilidad en el texto."
+      },
+      "take": "En el contexto clínico estudiado, los tres fármacos son alternativas razonables de segunda línea según perfil del paciente y protocolo local. Las cifras muestran que muchos precisan estrategia de rescate y reevaluación; no permiten afirmar equivalencia ni identidad de seguridad entre tratamientos.",
+      "refs": [
+        [
+          "1. Kapur y cols. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus. NEJM, 2019",
+          "https://pubmed.ncbi.nlm.nih.gov/31774955/"
+        ],
+        [
+          "2. ESETT. Resultados publicados en NEJM",
+          "https://www.nejm.org/doi/10.1056/NEJMoa1905795"
+        ],
+        [
+          "3. Chamberlain y cols. ESETT por grupos de edad. Lancet, 2020",
+          "https://pubmed.ncbi.nlm.nih.gov/32203691/"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-36449413",
+      "slug": "clarity-ad-lecanemab-beneficio-riesgo",
+      "kind": "clasico",
+      "topic": "Cognición y demencias",
+      "title": "Clarity AD: interpretar la eficacia de lecanemab en Alzheimer temprano",
+      "byline": "Van Dyck y cols. · New England Journal of Medicine · online 29 nov 2022",
+      "access": "Resumen, fragmentos y tabla de seguridad de Clarity AD [1, 2]; resumen TRAILBLAZER-ALZ 2 [3] y ficha pública de EMA [4].",
+      "lead": "La diferencia a los 18 meses fue de 0,45 puntos en CDR-SB. Comprender el desenlace y los daños es esencial para valorar un tratamiento dirigido al amiloide.",
+      "sections": [
+        [
+          "La hipótesis y el ensayo [1, 2]",
+          "Clarity AD estudió si eliminar formas agregadas de amiloide ralentizaba el deterioro en enfermedad de Alzheimer temprana. Incluyó 1.795 participantes de 50 a 90 años con deterioro cognitivo leve o demencia leve y biomarcadores de amiloide. En doble ciego se asignaron 898 a lecanemab intravenoso y 897 a placebo durante 18 meses."
+        ],
+        [
+          "La diferencia principal [1, 2]",
+          "La escala CDR-SB, de 0 a 18, empeoró una media ajustada de 1,21 puntos con lecanemab frente a 1,66 con placebo. Diferencia de −0,45 puntos (IC del 95 % de −0,67 a −0,23), equivalente a aproximadamente un 27 % menos de empeoramiento medio relativo al cambio del control. En ambos grupos progresó la enfermedad. No equivale a una reducción del 27 % de riesgo individual de demencia."
+        ],
+        [
+          "Daños y seguimiento [2]",
+          "El edema o derrame relacionado con amiloide (ARIA-E) apareció en 113/898 (12,6 %) frente a 15/897 (1,7 %): 10,9 puntos porcentuales adicionales. Las reacciones a la infusión ocurrieron en 237/898 (26,4 %) frente a 66/897 (7,4 %). Se requiere interpretar seguridad junto a beneficios. Completaron el ensayo con datos del objetivo primario 729/898 y 757/897, respectivamente; las pérdidas y la duración limitan la inferencia a largo plazo."
+        ],
+        [
+          "Otro ensayo de la clase terapéutica [3]",
+          "TRAILBLAZER-ALZ 2 aleatorizó a 1.736 personas con amiloide y tau documentados. A 76 semanas, donanemab mostró en la población combinada una diferencia de −0,70 puntos en CDR-SB (IC del 95 % de −0,95 a −0,45). ARIA-E se observó en 24,0 % con el fármaco y 2,1 % con placebo. Las diferencias en selección por tau, régimen y evaluación impiden comparar directamente la eficacia o seguridad de los dos fármacos."
+        ],
+        [
+          "Aplicación regulatoria y límites [4]",
+          "La autorización europea de lecanemab restringe la indicación a enfermedad temprana con amiloide confirmado en no portadores o heterocigotos de ApoE ε4 y establece medidas para gestionar ARIA. Estas condiciones son regulatorias y no equivalen a las de toda la cohorte original. El ensayo no informa por sí solo de disponibilidad, financiación o beneficio individual en España."
+        ]
+      ],
+      "chart": {
+        "title": "ARIA-E en Clarity AD",
+        "rows": [
+          [
+            "Lecanemab",
+            12.6
+          ],
+          [
+            "Placebo",
+            1.7
+          ]
+        ],
+        "caption": "Tabla de seguridad de Clarity AD [2]. ARIA-E en 113/898 y 15/897 participantes."
+      },
+      "take": "El beneficio medio debe ponderarse con el riesgo de ARIA y las exigencias de selección y seguimiento según ficha técnica vigente. Clarity AD demuestra una reducción del deterioro medio en 18 meses en su población estudiada, sin probar reversión de la enfermedad o beneficio sostenido indefinidamente.",
+      "refs": [
+        [
+          "1. Van Dyck y cols. Lecanemab in Early Alzheimer's Disease. NEJM, 2023",
+          "https://pubmed.ncbi.nlm.nih.gov/36449413/"
+        ],
+        [
+          "2. Clarity AD, publicación original y tabla de seguridad",
+          "https://www.nejm.org/doi/10.1056/NEJMoa2212948"
+        ],
+        [
+          "3. Sims y cols. Donanemab in Early Symptomatic Alzheimer Disease. JAMA, 2023",
+          "https://pubmed.ncbi.nlm.nih.gov/37459141/"
+        ],
+        [
+          "4. EMA. Leqembi, información pública y ficha técnica",
+          "https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi"
         ]
       ]
     },
@@ -132,6 +559,84 @@
         [
           "4. De Almeida y cols. Management of Bell palsy. Guía de práctica clínica, CMAJ, 2014",
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC4150706/"
+        ]
+      ]
+    },
+    {
+      "key": "curso-sen-cefaleas-residentes-32-2027",
+      "slug": "sen-curso-cefaleas-residentes-2027",
+      "kind": "formacion",
+      "topic": "Cefaleas",
+      "title": "Curso nacional de cefaleas de la SEN 2027: preinscripciones hasta el 15 de enero",
+      "byline": "Sociedad Española de Neurología · Convocatoria del 16 dic 2026",
+      "access": "Consultados aviso oficial y formulario de la SEN el 27 de diciembre de 2026. No se realizó inscripción.",
+      "lead": "La 32.ª edición se celebrará en Madrid en febrero de 2027. Va dirigida a residentes de Neurología socios de la SEN que no hayan participado anteriormente.",
+      "status": "Preinscripción abierta hasta el 15 de enero de 2027; admisión por selección.",
+      "cost": "Matrícula no especificada; alojamiento incluido bajo condiciones.",
+      "format": "Presencial, Madrid, 12–13 de febrero de 2027",
+      "until": "2027-01-15",
+      "sections": [
+        [
+          "Destinatarios y selección",
+          "Pueden solicitarlo residentes de primero a cuarto año que pertenezcan a la SEN y no hayan hecho el curso. Para R3 y R4 se valora el currículo en cefaleas; para R1 y R2 rige el orden de inscripción, con límite de dos residentes de esos cursos por hospital."
+        ],
+        [
+          "Documentación y plazo",
+          "La solicitud incluye un currículo de hasta dos páginas y autorización de la dirección del servicio o unidad de Neurología. El plazo oficial termina el 15 de enero de 2027. La consulta del formulario confirma que está habilitado; no acredita vacantes concretas."
+        ],
+        [
+          "Información por confirmar",
+          "La ficha anuncia el programa próximamente y no especifica matrícula, idioma docente ni créditos. El formulario contempla desplazamiento nacional y alojamiento para asistentes no residentes en Madrid o alrededores, del 11 al 13 de febrero. No se reembolsan gastos como taxis, dietas o kilometraje."
+        ]
+      ],
+      "take": "Conviene revisar los requisitos de elegibilidad y las condiciones logísticas antes de enviar documentación. El plazo de preinscripción está confirmado, pero el programa y la acreditación siguen pendientes de publicación.",
+      "refs": [
+        [
+          "SEN. Convocatoria XXXII Curso Nacional de Cefaleas",
+          "https://web.sen.es/noticias-y-actividades/noticias-sen/4051-xxxii-curso-nacional-de-cefaleas-para-residentes-de-neurologia-2027"
+        ],
+        [
+          "SEN. Formulario oficial y condiciones de desplazamiento y estancia",
+          "https://crm.sen.es/formularios-publicos/formulario-inscripcion-curso-cefaleas"
+        ]
+      ]
+    },
+    {
+      "key": "curso-sen-desmielinizantes-residentes-29-2027",
+      "slug": "sen-curso-desmielinizantes-residentes-2027",
+      "kind": "formacion",
+      "topic": "Neuroinmunología",
+      "title": "Enfermedades desmielinizantes: la SEN abre la convocatoria de su 29.ª edición",
+      "byline": "Sociedad Española de Neurología · Convocatoria del 16 dic 2026",
+      "access": "Consultados aviso oficial y formulario habilitado el 27 de diciembre de 2026. No se realizó inscripción.",
+      "lead": "El curso se celebrará en Valladolid los días 19 y 20 de marzo. La convocatoria está reservada a residentes R3 y R4 de Neurología que cumplan los requisitos de la SEN.",
+      "status": "Solicitudes hasta el 25 de enero de 2027; admisión por selección.",
+      "cost": "Matrícula no especificada; alojamiento incluido bajo condiciones.",
+      "format": "Presencial, Valladolid, 19–20 de marzo de 2027",
+      "until": "2027-01-25",
+      "sections": [
+        [
+          "Elegibilidad",
+          "Se requiere ser socio de la SEN al corriente de obligaciones y residente de Neurología de tercer o cuarto año, sin haber asistido antes al curso. Se prioriza a los residentes de último año. La asistencia completa a las dos jornadas es obligatoria."
+        ],
+        [
+          "Fechas y solicitud",
+          "El formulario oficial admite solicitudes hasta el 25 de enero de 2027. Está disponible en línea; no se ha comprobado el número de plazas libres ni se ha remitido ninguna candidatura."
+        ],
+        [
+          "Qué cubre y qué falta",
+          "Se prevé alojamiento de dos noches, del 18 al 20 de marzo, para personas que no vivan en Valladolid o alrededores; el formulario permite indicar necesidades de traslado dentro de España, sin reembolso de taxis, dietas ni kilometraje. Programa aún pendiente, sin detalle de créditos, coste de matrícula o idioma docente."
+        ]
+      ],
+      "take": "Es una convocatoria adecuada para residentes avanzados interesados en enfermedades desmielinizantes. El calendario y los requisitos están confirmados; deben comprobarse las condiciones finales y la aceptación antes de organizar el viaje.",
+      "refs": [
+        [
+          "SEN. Convocatoria XXIX Curso de Enfermedades Desmielinizantes",
+          "https://web.sen.es/noticias-y-actividades/noticias-sen/4050-xxix-curso-de-enfermedades-desmielinizantes-para-residentes-de-neurologia-de-la-sen-2027"
+        ],
+        [
+          "SEN. Formulario oficial 2027 y condiciones logísticas",
+          "https://crm.sen.es/formularios-publicos/xxix-enf-desmielinizantes-sen-2027"
         ]
       ]
     },
