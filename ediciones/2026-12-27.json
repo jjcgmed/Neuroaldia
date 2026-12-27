@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-27",
+  "posts": [
+    {
+      "key": "pmid-43186682",
+      "slug": "huntington-amt-130-controles-externos",
+      "kind": "novedad",
+      "topic": "Trastornos del movimiento",
+      "title": "Huntington y AMT-130. ¿Qué nos dicen tres años de comparación con controles externos?",
+      "lead": "Doce participantes que recibieron la dosis alta completaron tres años de seguimiento. Su evolución se comparó con la de 940 personas de una cohorte de historia natural. La diferencia favorece a la terapia génica, pero el tamaño del grupo de referencia no resuelve el problema de la selección.",
+      "byline": "Reilmann y cols. · The Lancet Neurology · 14 dic 2026, publicación electrónica",
+      "access": "Leídos el resumen de Reilmann en PubMed y en la revista [1, 2] y fragmentos de la publicación y el apéndice de GENERATION HD1 [3, 4]. Sin revisión íntegra de los protocolos.",
+      "sections": [
+        [
+          "¿Puede ralentizarse el deterioro?",
+          "AMT-130 (ifezuntirgene inilparvovec) es una terapia génica diseñada para reducir la huntingtina. La hipótesis era que tras una infusión bilateral en el estriado guiada por resonancia, las personas con enfermedad de Huntington sintomática temprana perderían menos función a lo largo de tres años. [1, 2]"
+        ],
+        [
+          "Qué se comparó realmente",
+          "Reilmann y colaboradores agruparon dos ensayos de fase 1/2 en personas de 25 a 65 años. El estadounidense era aleatorizado, doble ciego y con cirugía simulada. El europeo era abierto. En ambos, los objetivos primarios eran seguridad y tolerabilidad. [1]",
+          "Para estudiar la eficacia a tres años, el equipo comparó la dosis alta con controles externos de Enroll-HD emparejados por puntuación de propensión. El plan se cerró antes del bloqueo de la base de datos. Quienes pasaron de cirugía simulada a tratamiento activo contribuyeron al análisis de seguridad y quedaron fuera del de eficacia a tres años. [1]",
+          "De 144 candidatos se incluyeron 44, distribuidos entre dosis alta (21), baja (13) y cirugía simulada (10). El resumen describe por separado a 29 tratados, 17 con dosis alta y 12 con baja. Al cierre, 24 habían completado tres años, 12 por dosis. No se detalla en el resumen la situación individual de los restantes. [1]"
+        ],
+        [
+          "Una diferencia de 1,14 puntos",
+          "El desenlace principal de eficacia fue el cambio a tres años en la escala compuesta cUHDRS. La media ajustada descendió 0,38 puntos con dosis alta y 1,52 en los 940 controles externos. La diferencia fue de 1,14 puntos (IC del 95 % de 0,38 a 1,90). Ambos grupos empeoraron en promedio. La escala es continua y el estudio no aporta un riesgo relativo de pérdida de autonomía. [1]",
+          "En capacidad funcional total (TFC), el cambio fue de −0,36 frente a −0,88 puntos. La diferencia ajustada publicada fue de 0,53 (IC del 95 % de 0,04 a 1,01). En la prueba de símbolos y dígitos, la diferencia de 3,29 puntos (IC del 95 % de −0,10 a 6,67) interrumpió la secuencia jerárquica de pruebas. El resultado cognitivo sigue siendo incierto. [1]"
+        ],
+        [
+          "Seguridad y selección",
+          "Cuatro participantes con dosis alta sufrieron acontecimientos graves atribuidos a inflamación del sistema nervioso central. Todos se resolvieron sin secuelas. El resumen no desglosa los expuestos tras el cruce por dosis para calcular con seguridad el porcentaje afectado. El estudio fue financiado por uniQure. [1]",
+          "El emparejamiento solo equilibra las variables medidas que se incorporan al modelo. La selección para neurocirugía, las expectativas tras la intervención y las diferencias de seguimiento podrían explicar parte de la separación entre cohortes. Con tan pocos tratados a tres años, la evolución de cada uno pesa mucho en la estimación."
+        ],
+        [
+          "Qué enseñó GENERATION HD1",
+          "En este ensayo de fase 3 se aleatorizó a 791 personas con enfermedad manifiesta a tominersen intratecal cada 8 semanas (263), cada 16 (264) o placebo (264). El tratamiento se interrumpió anticipadamente. En el análisis no previsto de la semana 69, el cambio de cUHDRS frente a placebo fue peor con la pauta de 8 semanas, −0,54 puntos (IC del 98,75 % de −0,87 a −0,22). Con la de 16 semanas fue de −0,16 (de −0,49 a 0,16), resultado inconcluyente. [3, 4]",
+          "Ambas estrategias buscan reducir la huntingtina, pero difieren en molécula, vía, población, seguimiento y control. GENERATION HD1 muestra por qué la plausibilidad biológica necesita confirmación clínica. Comparar directamente las cifras de los dos estudios no permite ordenar los tratamientos por eficacia."
+        ]
+      ],
+      "take": "Si un ensayo aleatorizado con control concurrente confirma la diferencia y delimita el riesgo inflamatorio, podrá estimarse mejor el balance clínico en fases tempranas. Por ahora hay una asociación con menor deterioro medio. No permite atribuir el cambio a AMT-130, predecir años de autonomía ni recomendar su uso habitual.",
+      "refs": [
+        [
+          "1. Reilmann y cols. AMT-130 a tres años. Lancet Neurol, 2026 · PMID 43186682",
+          "https://pubmed.ncbi.nlm.nih.gov/43186682/"
+        ],
+        [
+          "2. Reilmann y cols. Publicación electrónica · DOI 10.1016/S1474-4422(26)00427-8",
+          "https://www.sciencedirect.com/science/article/pii/S1474442226004278"
+        ],
+        [
+          "3. Tominersen in Adults with Manifest Huntington’s Disease. NEJM, 2023",
+          "https://www.nejm.org/doi/10.1056/NEJMc2300400"
+        ],
+        [
+          "4. GENERATION HD1. Apéndice de resultados, página 25",
+          "https://www.nejm.org/doi/suppl/10.1056/NEJMc2300400/suppl_file/nejmc2300400_appendix.pdf#page=25"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-17942873",
+      "slug": "paralisis-bell-prednisolona-recuperacion",
+      "kind": "clasico",
+      "topic": "Nervio facial",
+      "title": "Parálisis de Bell. ¿Cuánto cambia la recuperación con prednisolona precoz?",
+      "lead": "A los tres meses, por cada 100 pacientes tratados con prednisolona se observaron unas 19 recuperaciones completas adicionales. A los nueve meses la ventaja aún era de unas 13. El ensayo escocés permitió separar el efecto del corticoide del posible beneficio del aciclovir.",
+      "byline": "Sullivan y cols. · New England Journal of Medicine · 18 oct 2007",
+      "access": "Consultados el resumen, fragmentos de métodos y resultados y la tabla 2 de Sullivan [1, 2], el resumen de Engström [3] y el apartado sobre corticoides de la guía canadiense [4].",
+      "sections": [
+        [
+          "Un problema de historia natural",
+          "Muchas personas con parálisis facial idiopática recuperan la función con el tiempo. Una serie de pacientes tratados podía mostrar una evolución favorable incluso con un fármaco ineficaz. Sullivan y colaboradores preguntaron si actuar pronto sobre la inflamación con prednisolona o sobre una posible causa viral con aciclovir aumentaba la recuperación completa. [1]"
+        ],
+        [
+          "Cómo separar dos tratamientos",
+          "En Escocia se aleatorizó a 551 personas de 16 años o más con debilidad facial unilateral sin causa identificada, dentro de las primeras 72 horas. El ensayo doble ciego factorial asignó diez días de prednisolona, aciclovir, ambos o doble placebo. El desenlace principal era recuperar una función facial normal, grado I de House–Brackmann, a los tres o nueve meses. [1, 2]",
+          "Para estimar el efecto de la prednisolona se agruparon los dos brazos que la recibieron y se compararon con los dos que no la recibieron. Por eso el grupo sin prednisolona incluye también pacientes tratados con aciclovir. [2]"
+        ],
+        [
+          "Cómo cambió la diferencia con el tiempo",
+          "A los tres meses se habían recuperado 205/247 (83,0 %) con prednisolona y 152/239 (63,6 %) sin ella. Diferencia de 19,4 puntos porcentuales (IC del 95 % de 11,7 a 27,1) y odds ratio ajustada de 2,44 (IC del 95 % de 1,55 a 3,84). [1, 2]",
+          "A los nueve meses fueron 237/251 (94,4 %) frente a 200/245 (81,6 %). Diferencia de 12,8 puntos (IC del 95 % de 7,2 a 18,4) y odds ratio ajustada de 3,32 (IC del 95 % de 1,72 a 6,44). Con una recuperación tan frecuente, interpretar esa razón de oportunidades como si triplicara la probabilidad exageraría el beneficio. [1, 2]",
+          "Con aciclovir se recuperaron a los nueve meses 211/247 (85,4 %) frente a 226/249 (90,8 %) sin él. La odds ratio ajustada de 0,61 (IC del 95 % de 0,33 a 1,11) no demuestra beneficio ni establece equivalencia. El ensayo no registró eventos adversos graves en ningún grupo. [1, 2]"
+        ],
+        [
+          "Una réplica con otro desenlace",
+          "En 2008, Engström y colaboradores midieron el tiempo hasta alcanzar 100 puntos en la escala Sunnybrook durante 12 meses. De 839 aleatorizados, analizaron a 829. La recuperación fue más rápida con prednisolona (416 frente a 413, razón de riesgos instantáneos de recuperación de 1,40, IC del 95 % de 1,18 a 1,64). Para valaciclovir la estimación fue 1,01 (0,85 a 1,19). La frecuencia de pacientes con efectos adversos fue similar entre brazos. [3]",
+          "La concordancia refuerza el efecto del corticoide al medir tanto la velocidad como la proporción de recuperaciones. Cambian la escala y el antiviral. Un aumento del 40 % en la tasa instantánea de recuperación no implica acortar un 40 % la duración de la parálisis."
+        ],
+        [
+          "Qué añade la guía y a quién representa el ensayo",
+          "La guía canadiense de 2014 recomendó corticoides. Al sintetizar varios estudios estimó un riesgo relativo de recuperación insatisfactoria de 0,69 (IC del 95 % de 0,55 a 0,87). El número necesario a tratar estimado fue de 50 en paresia leve o moderada y de 8 en parálisis grave o completa. Son estimaciones de la guía para otro desenlace, distintas de las proporciones del ensayo escocés. [4]",
+          "Sullivan obtuvo resultados finales de 496/551 participantes. Las pérdidas podrían sesgar la comparación, aunque ponderar por la probabilidad de abandono apenas cambió los resultados. Se excluyeron, entre otros, embarazo, diabetes mal controlada y herpes zóster. La ausencia de eventos graves en esta muestra no descarta daños raros. [1, 2]"
+        ]
+      ],
+      "chart": {
+        "title": "Recuperación completa de la función facial",
+        "rows": [
+          [
+            "3 meses con prednisolona",
+            83
+          ],
+          [
+            "3 meses sin prednisolona",
+            63.6
+          ],
+          [
+            "9 meses con prednisolona",
+            94.4
+          ],
+          [
+            "9 meses sin prednisolona",
+            81.6
+          ]
+        ],
+        "caption": "Sullivan y cols., tabla 2 [2]. Grado I de House–Brackmann con y sin prednisolona, respectivamente. A los tres meses, 205/247 y 152/239. A los nueve, 237/251 y 200/245."
+      },
+      "take": "Ante una parálisis facial periférica idiopática valorada en las primeras 72 horas, estos datos respaldan considerar el corticoide precoz si no hay contraindicaciones. El ensayo no establece el efecto de empezar más tarde ni resuelve si añadir un antiviral beneficia a un subgrupo con parálisis completa.",
+      "refs": [
+        [
+          "1. Sullivan y cols. Early treatment with prednisolone or acyclovir in Bell’s palsy. NEJM, 2007",
+          "https://pubmed.ncbi.nlm.nih.gov/17942873/"
+        ],
+        [
+          "2. Sullivan y cols. Ensayo original, tabla 2 y resultados",
+          "https://www.nejm.org/doi/pdf/10.1056/nejmoa072006#page=6"
+        ],
+        [
+          "3. Engström y cols. Prednisolone and valaciclovir in Bell’s palsy. Lancet Neurol, 2008",
+          "https://pubmed.ncbi.nlm.nih.gov/18849193/"
+        ],
+        [
+          "4. De Almeida y cols. Management of Bell palsy. Guía de práctica clínica, CMAJ, 2014",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4150706/"
+        ]
+      ]
+    },
+    {
+      "key": "curso-ean-spring-school-2027",
+      "slug": "ean-spring-school-austria-2027",
+      "kind": "formacion",
+      "topic": "Neurología general",
+      "title": "EAN Spring School 2027 en Austria. Quién puede solicitarla y qué gastos cubre",
+      "lead": "La Academia Europea de Neurología acepta candidaturas hasta el 31 de enero de 2027. El programa combina genética, neuroinmunología y urgencias neurológicas. También contempla una vía de acceso para especialistas recientes.",
+      "byline": "European Academy of Neurology · Convocatoria consultada el 27 dic 2026",
+      "access": "Leídas la convocatoria oficial, las condiciones de elegibilidad y el programa de 2027 [1]. El enlace de solicitud dirige a MyEAN [2]. No se pudo consultar el formulario interno ni el número de plazas disponibles.",
+      "status": "Solicitud abierta hasta el 31 de enero de 2027. Admisión por selección.",
+      "cost": "EAN cubre docencia, alojamiento, manutención y programa. Viaje a cargo del participante.",
+      "format": "Presencial en Frankenfels, Austria, del 12 al 16 de mayo de 2027",
+      "until": "2027-01-31",
+      "sections": [
+        [
+          "Tres días de docencia presencial",
+          "La llegada al hotel Steinschaler Dörfl de Frankenfels está prevista para el miércoles 12 de mayo y la salida para el domingo 16. Es obligatoria la participación completa. Del 13 al 15 habrá sesiones de mañana y talleres rotatorios por la tarde en grupos de 40. [1]",
+          "El programa incluye genética de enfermedades de pequeño vaso, encefalitis autoinmunes, biomarcadores, estatus epiléptico y urgencias neuromusculares. La convocatoria y el programa están en inglés. La ficha no especifica por separado el idioma docente ni una cifra de créditos. Se anuncia certificado al completar el curso. [1]"
+        ],
+        [
+          "La diferencia entre residentes y especialistas",
+          "Aunque la presentación se dirige a residentes, el apartado de elegibilidad incluye miembros Full que trabajen en países miembros institucionales plenos o correspondientes y estén dentro de los cinco años siguientes a su última titulación en neurología. También existen vías para miembros RRFS según el país de trabajo. Se requieren al menos dos años de formación clínica en neurología en la fecha del encuentro. [1]",
+          "La afiliación RRFS o Full debe estar activa al solicitar la escuela. La EAN advierte de que aprobar el alta puede llevar diez días laborables y aconseja tramitarla con al menos tres semanas de margen. La ficha no cuantifica el coste de afiliarse. [1]"
+        ],
+        [
+          "Solicitud y selección",
+          "El plazo va del 1 de diciembre de 2026 al 31 de enero de 2027. La EAN enlaza su portal MyEAN y pide acreditar los dos años de experiencia o la elegibilidad mediante un documento del supervisor, director del programa o empleador. Se valoran la solicitud, el currículo y la impresión global. Se prevé comunicar los resultados a mediados de marzo. [1, 2]",
+          "Puede proponerse un caso relacionado con el programa mediante un resumen de hasta 250 palabras que explique su relevancia clínica. La EAN seleccionará hasta seis para presentación oral. [1]"
+        ],
+        [
+          "Cómo interpretar el aforo",
+          "La escuela anuncia capacidad para 120 participantes, aunque prevé aceptar 130 candidaturas para compensar cancelaciones. Ninguna de esas cifras indica cuántas plazas quedan. La EAN cubre la estancia, la manutención y la docencia. El desplazamiento corre a cargo del participante, con cuatro posibles ayudas de hasta 500 euros sujetas a criterios de renta del país. [1]"
+        ]
+      ],
+      "take": "Para quien ya terminó la residencia, lo primero es comprobar la categoría Full, el país de trabajo y la fecha de titulación. Si falta activar la afiliación, el margen recomendado por la EAN sitúa el trámite hacia el 10 de enero. El cierre oficial de candidaturas sigue siendo el 31 de enero de 2027.",
+      "refs": [
+        [
+          "1. EAN Spring School 2027. Convocatoria, elegibilidad, financiación y programa",
+          "https://www.ean.org/learn/educational-events/spring-school"
+        ],
+        [
+          "2. MyEAN. Portal oficial de solicitudes enlazado desde la convocatoria",
+          "https://my.ean.org/s/application-hub"
+        ]
+      ]
+    }
+  ]
+}
