@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-28",
+  "posts": [
+    {
+      "key": "10.1001/jamaneurol.2026.4852",
+      "slug": "radiculopatias-mapas-dermatomas-calor",
+      "kind": "novedad",
+      "topic": "Neuromuscular y semiología",
+      "title": "Radiculopatías: por qué los dermatomas de los manuales no siempre encajan",
+      "lead": "Un estudio danés encuentra que la pérdida de sensibilidad al calor es frecuente y se distribuye por territorios más amplios de los que sugieren los mapas clásicos. ¿Mejora eso la localización de la raíz lesionada?",
+      "byline": "JAMA Neurology · 21 dic 2026",
+      "access": "Resumen y puntos clave del original de Andersen, resumen de PubMed de Albert y cols. y resumen de McAnany y cols. No se revisaron las figuras ni el texto completo del original.",
+      "sections": [
+        [
+          "La pregunta topográfica",
+          "Un dermatoma representa un territorio cutáneo inervado predominantemente por una raíz espinal; no implica que esta tenga una frontera sensitiva rígida. Andersen y colaboradores estudiaron si una exploración multimodal en pacientes con lesión radicular visible en resonancia magnética (RM) permitiría mejorar los mapas clásicos. [1]"
+        ],
+        [
+          "Cómo se construyó el mapa",
+          "Estudio transversal de un solo centro de Aarhus (Dinamarca), con pacientes procedentes de Neurocirugía entre julio de 2023 y diciembre de 2025. De 112 explorados se incluyeron 96, con edad media de 48 años (DE 14) y 48 mujeres. Las lesiones afectaban a una o dos raíces cervicales o lumbosacras contiguas. Se delimitaron las alteraciones al calor, al frío, al pinchazo, al roce con estímulo punzante y al tacto ligero. Con las lesiones de una sola raíz C6, C7, L5 y S1 se elaboraron mapas vectorizados. El estudio no contó con seguimiento ni con un grupo sin radiculopatía. [1]"
+        ],
+        [
+          "El calor como modalidad sensitiva",
+          "Se detectó alguna anomalía sensitiva en 87 de 96 (91 %; IC del 95 %: 83–95). La pérdida de sensibilidad al calor, presente en 80 de 96 (83 %; IC del 95 %: 75–89), fue la alteración de mayor extensión espacial. Los fenómenos sensitivos positivos se observaron en 36 de 96 (38 %; IC del 95 %: 28–47). La alodinia al frío se encontró en seis pacientes, frente a tres para el calor y tres para el tacto ligero. [1]",
+          "Los territorios de las raíces vecinas se solapaban. Una alteración de la termopercepción puede ayudar a encontrar un déficit, pero estos resultados no demuestran que explorar el calor permita asignar con precisión el nivel radicular. Los porcentajes son frecuencias de hallazgos entre casos seleccionados, no riesgos relativos ni estimaciones de sensibilidad o especificidad frente a una población diagnóstica no seleccionada."
+        ],
+        [
+          "Qué sabíamos sobre el dolor radicular",
+          "Albert y colaboradores estudiaron en 2019 los dibujos del dolor de 93 pacientes con compromiso L5 o S1 confirmado clínica y radiológicamente. Los mapas coincidían aproximadamente en un 50–80 % con los dermatomas publicados. En una segunda parte, 18 clínicos clasificaron dibujos de 53 pacientes; disponer de mapas derivados de la muestra no mejoró su capacidad de distinguir el nivel afectado por encima del azar. [2]",
+          "Por otra parte, McAnany y colaboradores revisaron 239 niveles cervicales en pacientes seleccionados por su mejoría tras cirugía: solo 129 (54 %) seguían el patrón habitual en cuanto a dolor o adormecimiento. [3] Estos estudios analizan la distribución de síntomas, mientras el trabajo de 2026 caracteriza signos elicitados durante la exploración. Son complementarios, no validaciones exactas de los nuevos mapas."
+        ],
+        [
+          "Límites antes de generalizar",
+          "El reclutamiento neuroquirúrgico y la exclusión de 16 participantes pueden afectar a la representatividad. El resumen no permite comprobar las razones de exclusión, los denominadores específicos por raíz, la reproducibilidad entre examinadores o las molestias derivadas de la exploración. Una lesión en RM no siempre coincide con la causa funcional de todos los síntomas. Tampoco se ha probado cuánto añade el examen térmico a la exploración habitual en una consulta de neurología general."
+        ]
+      ],
+      "chart": {
+        "title": "Alodinia evocada según modalidad sensitiva",
+        "rows": [
+          [
+            "Frío · 6 de 96",
+            6
+          ],
+          [
+            "Calor · 3 de 96",
+            3
+          ],
+          [
+            "Tacto ligero · 3 de 96",
+            3
+          ]
+        ],
+        "caption": "Andersen y cols. [1]. Porcentajes redondeados publicados; misma muestra transversal. Un paciente puede presentar más de una modalidad de alodinia."
+      },
+      "take": "Los resultados invitan a interpretar el mapa sensitivo junto a la distribución de la debilidad, los reflejos, la historia, la imagen y, cuando proceda, la neurofisiología, en lugar de tratar los límites del dermatoma como una prueba localizadora definitiva. Falta una validación independiente de la utilidad incremental de estos mapas. No se ha evaluado un cambio de algoritmo diagnóstico ni una recomendación de guía.",
+      "refs": [
+        [
+          "1. Andersen PA y cols. Refining Cervical and Lumbosacral Dermatomes Using Multimodal Sensory Testing. JAMA Neurol, 2026",
+          "https://doi.org/10.1001/jamaneurol.2026.4852"
+        ],
+        [
+          "2. Albert HB y cols. Where do patients with MRI-confirmed single-level radiculopathy experience pain? Chiropr Man Therap, 2019",
+          "https://pubmed.ncbi.nlm.nih.gov/31608144/"
+        ],
+        [
+          "3. McAnany SJ y cols. Observed patterns of cervical radiculopathy. Spine J, 2019",
+          "https://pubmed.ncbi.nlm.nih.gov/30121324/"
+        ]
+      ]
+    },
+    {
+      "key": "10.1002/ana.78418",
+      "slug": "eeg-continuo-carga-patrones-pronostico-neurocritico",
+      "kind": "novedad",
+      "topic": "Neurocríticos y EEG",
+      "title": "EEG continuo: la carga de patrones periódicos se asocia más al pronóstico que su frecuencia",
+      "lead": "Una cohorte de más de 20.000 pacientes relaciona la duración de determinados patrones con el pronóstico. El ensayo TELSTAR recuerda por qué suprimir una anomalía electroencefalográfica no equivale a mejorar el estado del paciente.",
+      "byline": "Annals of Neurology · 24 dic 2026",
+      "access": "Resumen del artículo de Tăuțan y cols. en Wiley y resumen de TELSTAR en NEJM. Consulta del objetivo y definición del desenlace en el original de Zafar de 2021; no se revisaron suplementos.",
+      "sections": [
+        [
+          "Qué quiere medir el estudio",
+          "En el EEG continuo interesa diferenciar la velocidad de repetición de un patrón (frecuencia en Hz) del porcentaje del registro durante el que está presente (carga). Una hipótesis es que distintas formas de actividad rítmica y periódica y su persistencia aporten información pronóstica diferente. El artículo explora asociaciones, no la eficacia de su tratamiento. [1]"
+        ],
+        [
+          "Una cohorte de tres hospitales",
+          "De 34.773 personas evaluadas se incluyeron 20.675 adultos monitorizados más de dos horas en tres hospitales de Boston entre 2009 y 2024. La mediana de edad fue 64 años (RIC 50–74). Los autores clasificaron patrones mediante algoritmos previamente validados y construyeron 774 medidas de exposición, con ventanas de 24 y 72 horas y una de máxima carga de seis horas. [1]",
+          "El desenlace principal era una puntuación de 3 a 6 en la escala de Rankin modificada (mRS) al alta. Se estudió también mortalidad y una mRS de 0 a 2 a los 90 días. No había una estrategia terapéutica asignada al azar: se compararon cargas y características del EEG mediante análisis ajustados por variables clínicas, incluyendo modelos de regresión regularizada y de supervivencia."
+        ],
+        [
+          "La diferencia entre frecuencia y carga",
+          "Un incremento del 25 % en la carga de la ventana de seis horas de mayor actividad se relacionó con un aumento relativo de aproximadamente el 20 % del riesgo de mal desenlace, según el resumen. La asociación fue más marcada con las descargas periódicas generalizadas y lateralizadas (GPD y LPD). La actividad delta rítmica lateralizada (LRDA) mostró asociaciones nulas o inversas. [1]",
+          "El resumen sitúa el área bajo la curva ROC en 0,631 para modelos con carga y 0,639 para carga y frecuencia, sin mejora apreciable de la discriminación. Es un rendimiento modesto para una predicción aislada. El resumen no aporta el riesgo basal de cada categoría, los intervalos de confianza de esas estimaciones, las pérdidas a 90 días ni una comparación sistemática de daños. No se puede convertir ese incremento relativo en puntos de riesgo absoluto ni en un umbral de tratamiento."
+        ],
+        [
+          "El precedente de las grandes bases de EEG",
+          "En 2021, Zafar y colaboradores estudiaron 1.967 pacientes de un centro con más de 16 horas de monitorización, utilizando anotación automatizada para analizar la relación dosis-respuesta de la carga. [2] El desenlace se dicotomizaba de otra forma (mRS 5–6 frente a 0–4); los tamaños de efecto no son directamente comparables. Los trabajos comparten centro y período de reclutamiento potencial, por lo que no deben considerarse necesariamente validaciones independientes."
+        ],
+        [
+          "TELSTAR: asociación no significa beneficio al tratar",
+          "En 2022, TELSTAR aleatorizó a 172 pacientes en coma tras parada cardíaca a tratamiento intensivo de los patrones durante al menos 48 horas más cuidados habituales o a cuidados habituales solos. La supresión completa se logró en 49 de 88 (56 %) frente a 2 de 83 (2 %). Pero el desenlace desfavorable a tres meses, medido por la escala CPC, ocurrió en 79 de 88 (90 %) frente a 77 de 84 (92 %). La diferencia publicada fue de 2 puntos porcentuales a favor de la intervención (IC del 95 %: −7 a 11; p=0,68). [3]",
+          "La mortalidad fue del 80 % y del 82 %, respectivamente; la ventilación y la estancia en críticos fueron algo más prolongadas con la estrategia intensiva. No es una demostración de equivalencia. TELSTAR estudió específicamente el coma posanóxico, no todos los pacientes monitorizados ni todas las crisis electrográficas."
+        ],
+        [
+          "Qué puede confundir la asociación",
+          "La gravedad de la lesión, la etiología, la sedación, los fármacos anticrisis, la duración de la monitorización y las decisiones de limitación del soporte pueden modificar tanto los patrones del EEG como el pronóstico. El ajuste no elimina necesariamente esa confusión. Se necesitan estudios prospectivos de otros centros y ensayos que evalúen estrategias por subtipo y carga; una asociación inversa de LRDA no demuestra que este patrón sea protector."
+        ]
+      ],
+      "chart": {
+        "title": "TELSTAR: supresión del EEG frente a desenlace clínico",
+        "rows": [
+          [
+            "Supresión · tratamiento (49/88)",
+            56
+          ],
+          [
+            "Supresión · control (2/83)",
+            2
+          ],
+          [
+            "Mal desenlace a tres meses · tratamiento (79/88)",
+            90
+          ],
+          [
+            "Mal desenlace a tres meses · control (77/84)",
+            92
+          ]
+        ],
+        "caption": "TELSTAR, 2022 [3]. Porcentajes publicados redondeados; desenlaces distintos dentro del mismo ensayo. Suprimir el patrón y reducir el mal desenlace no son el mismo objetivo. Un paciente del grupo control no dispone del dato de supresión."
+      },
+      "take": "Si se confirma prospectivamente, cuantificar la carga y especificar el tipo de patrón podría mejorar la descripción pronóstica del EEG continuo. Por ahora esta cohorte no valida una indicación universal de tratamiento intensivo ni una regla para limitar cuidados; tampoco evalúa el tratamiento de un estatus electrográfico establecido. La interpretación clínica requiere etiología, evolución y otros datos pronósticos. No se presenta como recomendación de una guía.",
+      "refs": [
+        [
+          "1. Tăuțan AM y cols. Epileptiform Activity Burden and Clinical Outcomes in 20,675 Hospitalized Patients. Ann Neurol, 2026",
+          "https://doi.org/10.1002/ana.78418"
+        ],
+        [
+          "1. Resumen publicado por Wiley, acceso directo",
+          "https://onlinelibrary.wiley.com/doi/10.1002/ana.78418"
+        ],
+        [
+          "2. Zafar SF y cols. Automated annotation of epileptiform burden and its association with outcomes. Ann Neurol, 2021",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8516549/"
+        ],
+        [
+          "3. Ruijter BJ y cols. TELSTAR. Treating Rhythmic and Periodic EEG Patterns in Comatose Survivors of Cardiac Arrest. NEJM, 2022",
+          "https://pubmed.ncbi.nlm.nih.gov/35196426/"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-30673543",
+      "slug": "leap-levodopa-inicio-temprano-parkinson",
+      "kind": "clasico",
+      "topic": "Trastornos del movimiento",
+      "title": "LEAP: ¿retrasar la levodopa protege frente a la progresión del párkinson?",
+      "lead": "Durante décadas se debatió si la levodopa podía acelerar o frenar la neurodegeneración. El diseño de inicio diferido de LEAP permitió separar mejor el efecto sintomático del hipotético efecto modificador de la enfermedad.",
+      "byline": "New England Journal of Medicine · 24 ene 2019 (fecha del número)",
+      "access": "Resumen y apartados de resultados y tablas 2–3 de LEAP; resumen de ELLDOPA, resumen y resultados del seguimiento a cinco años, y recomendaciones 1–2 de la AAN (2021). No se revisaron suplementos.",
+      "sections": [
+        [
+          "El problema que dejó ELLDOPA",
+          "En 2004, ELLDOPA había asignado a 361 personas con párkinson temprano a placebo o tres dosis de levodopa durante 40 semanas, seguidas de dos de retirada. La puntuación UPDRS empeoró 7,8 puntos con placebo y mejoró 1,4 puntos con levodopa a 600 mg/día; sin embargo, los resultados de neuroimagen en una submuestra apuntaban en otra dirección. [2] La retirada podía ser demasiado breve para eliminar el efecto sintomático residual y la señal del transportador dopaminérgico no equivale necesariamente a contar neuronas."
+        ],
+        [
+          "Cómo se diseñó LEAP",
+          "En 2019, Verschuur y colaboradores aleatorizaron con doble enmascaramiento a 445 pacientes con enfermedad temprana que aún no necesitaban medicación por discapacidad: 222 recibieron levodopa/carbidopa (300/75 mg al día) durante 80 semanas y 223 placebo durante 40 semanas seguido del mismo fármaco durante 40 semanas. La hipótesis era que si el inicio precoz modificaba la enfermedad, persistiría una diferencia una vez tratados los dos grupos. El desenlace principal era la diferencia entre grupos del cambio en la escala UPDRS total (0–176, mayor puntuación indica más gravedad) hasta la semana 80. [1]"
+        ],
+        [
+          "Dos momentos, dos preguntas",
+          "A la semana 40, el cambio medio fue de −3,1 puntos con inicio temprano y +2,0 con el diferido; diferencia −5,1 puntos (IC del 95 %: −7,2 a −2,9). Ese resultado durante la fase controlada con placebo es compatible con el beneficio sintomático. A la semana 80, con datos de 207 y 210 pacientes respectivamente, los cambios fueron de −1,0 y −2,0 puntos: diferencia de +1,0 punto (IC del 95 %: −1,5 a 3,5; p=0,44). [1]",
+          "Al tratarse de una escala continua, el efecto pertinente se expresa como diferencia de puntos, no como reducción relativa del riesgo. El segundo análisis, de las pendientes entre semanas 44 y 80, no cumplió el criterio de no inferioridad fijado. El ensayo no encontró evidencia convincente de modificación del curso clínico con este régimen. No prueba ausencia absoluta de efectos biológicos.",
+          "Por necesidad sintomática, 87 de 223 pacientes (39 %) asignados a inicio diferido empezaron levodopa antes de lo planificado. Esto reduce la diferencia real de exposición y puede atenuar la comparación; los análisis por protocolo siguieron una pauta similar. [1]"
+        ],
+        [
+          "Tolerabilidad y seguimiento posterior",
+          "Durante la primera fase se registraron náuseas en 51/222 (23,0 %) con levodopa frente a 32/223 (14,3 %) con placebo: 8,7 puntos porcentuales adicionales y un riesgo relativo crudo aproximado de 1,60 (p=0,02; tabla 3). No se observó una diferencia estadísticamente significativa en discinesias ni fluctuaciones motoras durante las 80 semanas. [1, 3]",
+          "En la extensión publicada en 2024 completaron la visita de cinco años 321 participantes (de los 445 aleatorizados inicialmente). Presentaban discinesias 46/160 (29 %) del grupo de inicio temprano y 62/161 (39 %) del diferido (p=0,06); tampoco se encontró una diferencia significativa en la evolución del UPDRS. [4] La comparación es imprecisa y está expuesta a pérdidas: quienes completaron cinco años eran más jóvenes y menos sintomáticos al inicio. No implica que ambas estrategias sean idénticas."
+        ],
+        [
+          "Lo que dicen las recomendaciones",
+          "La AAN publicó en 2021 una guía diferenciada de estos ensayos, que favorece la levodopa como tratamiento dopaminérgico inicial de los síntomas motores en el párkinson temprano cuando se necesita tratamiento (nivel B). También recomienda emplear la menor dosis eficaz y monitorizar los efectos adversos. [5] La decisión depende del impacto funcional, edad, preferencias y perfil de efectos adversos, no solo del momento del diagnóstico."
+        ]
+      ],
+      "chart": {
+        "title": "Discinesias en el seguimiento de cinco años de LEAP",
+        "rows": [
+          [
+            "Inicio temprano · 46 de 160",
+            29
+          ],
+          [
+            "Inicio diferido · 62 de 161",
+            39
+          ]
+        ],
+        "caption": "Frequin y cols., 2024 [4]. Porcentajes redondeados publicados en quienes completaron el seguimiento. p=0,06; comparación no concluyente, con posibles pérdidas selectivas."
+      },
+      "take": "LEAP ayuda a distinguir cuándo tratar síntomas de cuándo intervenir sobre la historia natural. No respalda demorar un tratamiento sintomático necesario por un supuesto efecto neurotóxico ni iniciarlo únicamente con intención neuroprotectora. El ensayo no estudió todas las dosis, etapas de la enfermedad o duraciones posibles. La indicación clínica y el balance de riesgos se individualizan.",
+      "refs": [
+        [
+          "1. Verschuur CVM y cols. Randomized Delayed-Start Trial of Levodopa in Parkinson’s Disease (LEAP). NEJM, 2019",
+          "https://pubmed.ncbi.nlm.nih.gov/30673543/"
+        ],
+        [
+          "2. Fahn S y cols. Levodopa and the progression of Parkinson’s disease (ELLDOPA). NEJM, 2004",
+          "https://pubmed.ncbi.nlm.nih.gov/15590952/"
+        ],
+        [
+          "3. LEAP, texto original y tabla 3",
+          "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1809983#page=9"
+        ],
+        [
+          "4. Frequin HL y cols. Long-Term Follow-Up of the LEAP Study. Mov Disord, 2024",
+          "https://pubmed.ncbi.nlm.nih.gov/38644623/"
+        ],
+        [
+          "5. Pringsheim T y cols. AAN. Dopaminergic Therapy for Motor Symptoms in Early Parkinson Disease, 2021",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8672433/"
+        ]
+      ]
+    },
+    {
+      "key": "curso-ineurocampus-eeg-basica-3-2027",
+      "slug": "curso-eeg-basico-online-2027",
+      "kind": "formacion",
+      "topic": "Neurofisiología clínica",
+      "title": "Curso básico de EEG en línea: nueva edición con inicio en febrero de 2027",
+      "lead": "iNeuroCampus y Evidenze anuncian matrícula anticipada abierta para un curso de 37 horas de interpretación electroencefalográfica. Hay discrepancias en la numeración de la edición y la acreditación, que conviene aclarar.",
+      "byline": "iNeuroCampus / Evidenze · 3 feb 2027–2 feb 2028",
+      "access": "Ficha de iNeuroCampus y ficha de matrícula del Campus Evidenze, consultadas el 28 de diciembre de 2026.",
+      "status": "Matrícula anticipada abierta hasta el 15 de enero de 2027",
+      "cost": "239,20 € hasta el 15/01; 299 € después",
+      "format": "100 % en línea · 37 horas",
+      "until": "2027-01-15",
+      "sections": [
+        [
+          "Contenidos y destinatarios",
+          "La formación tiene cuatro módulos centrados en fundamentos técnicos, EEG normal de adultos, maduración del EEG pediátrico y reconocimiento de trazados patológicos, incluidas encefalopatías y anomalías epileptiformes. Combina teoría con interpretación de registros y se dirige, entre otros, a especialistas y médicos en formación de neurología, neurofisiología, neurocirugía y psiquiatría. [1, 2]"
+        ],
+        [
+          "Calendario y requisitos técnicos",
+          "El campus sitúa la actividad entre el 3 de febrero de 2027 y el 2 de febrero de 2028. A partir del acceso a los materiales cada estudiante dispone de nueve semanas para completarla. La docencia es a distancia, sin sede presencial, con ficha publicada en castellano; no consta una declaración expresa sobre el idioma docente. Para la parte interactiva se requiere Windows, o emulación de ese sistema en macOS. El umbral de superación anunciado es el 80 %. [1, 2]"
+        ],
+        [
+          "Qué se puede confirmar de la convocatoria",
+          "El campus muestra el estado matrícula abierta, con 239,20 € y plazo de tarifa anticipada desde el 15 de diciembre de 2026 al 15 de enero de 2027. Su descripción detalla después matrícula ordinaria de 299 € desde el 16 de enero hasta el 1 de diciembre de 2027. Este aviso caduca al terminar la primera fase; no equivale al cierre de toda la convocatoria. No se ha podido confirmar la disponibilidad de plazas. [2]"
+        ],
+        [
+          "Edición y acreditación pendientes de aclaración",
+          "La ficha del campus identifica la tercera edición. La página de iNeuroCampus enlaza a esa convocatoria, pero parte de su texto sigue mencionando la segunda. Ambas anuncian en su cabecera la solicitud de acreditación CFC; la descripción de iNeuroCampus también menciona 3,7 créditos y un expediente. No está claro si corresponden a esta edición o a una anterior. [1, 2] No debe darse por concedida la acreditación de 2027 ni confundirse CFC con ECTS."
+        ]
+      ],
+      "take": "Puede ser una introducción útil para interpretar de forma estructurada trazados habituales y reconocer artefactos, con práctica sobre registros. No sustituye una rotación supervisada o formación avanzada en EEG. Antes de inscribirse conviene confirmar la edición exacta, la acreditación aplicable, el calendario y la compatibilidad técnica.",
+      "refs": [
+        [
+          "1. iNeuroCampus. Programa Formativo en Electroencefalografía Básica, ficha docente",
+          "https://www.ineurocampus.com/index.php/nuestras-formaciones/eeg-basica-3-edicion"
+        ],
+        [
+          "2. Campus Evidenze. Tercera edición, estado de matrícula, precio y fechas",
+          "https://www.evidenzecampus.com/cursos/detalle/programa-formativo-en-electroencefalografia-basica-3a-edicion/312"
+        ]
+      ]
+    }
+  ]
+}
