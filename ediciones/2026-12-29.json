@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-29",
+  "posts": [
+    {
+      "key": "10.1093/brain/awag444",
+      "slug": "ela-cognicion-conducta-dimensiones",
+      "kind": "novedad",
+      "topic": "ELA y cognición",
+      "title": "ELA: la alteración conductual no siempre acompaña al deterioro cognitivo",
+      "lead": "Una cohorte de 777 personas con ELA identifica perfiles cognitivos y conductuales parcialmente independientes. El resultado cuestiona la utilidad de describir toda la afectación extramotora mediante categorías rígidas.",
+      "byline": "Brain · 26 dic 2026 (publicación electrónica)",
+      "access": "Resumen del manuscrito aceptado de Palumbo en Brain y registro PubMed; resúmenes de Phukan y Murphy; apartados sobre cognición del consenso Strong y de la guía EAN. Sin texto completo ni suplemento del estudio nuevo.",
+      "sections": [
+        [
+          "¿Qué se quiso comprobar?",
+          "Palumbo y colaboradores examinaron si la afectación cognitiva y conductual en la ELA se organiza mejor como gradientes parcialmente independientes que como categorías diagnósticas discretas. La hipótesis es relevante porque no siempre coinciden los problemas detectados en una exploración neuropsicológica con los cambios observados por el entorno del paciente. [1]"
+        ],
+        [
+          "Cómo se estudió",
+          "Estudio observacional del registro de ELA de Piamonte y Valle de Aosta. Participaron 777 personas (453 hombres y 324 mujeres; media de edad 65,5 años). Se utilizaron siete indicadores procedentes de la Edinburgh Cognitive and Behavioural ALS Screen (ECAS) y la Frontal Systems Behavior Scale. Un modelo estadístico de clases latentes identificó perfiles sin imponer inicialmente las categorías clínicas de Strong. Se contrastaron con una batería neuropsicológica independiente y con dicha clasificación. El resumen no especifica un único desenlace primario predefinido, ni un grupo control sano. [1]"
+        ],
+        [
+          "Cuatro perfiles en la misma enfermedad",
+          "Las dos dimensiones mostraron una correlación de Spearman de 0,21. El modelo distinguió un perfil preservado (33,2 %), uno predominantemente cognitivo (29,5 %), otro conductual (24,6 %) y uno grave con características frontotemporales (12,7 %). Son proporciones del modelo, no tasas de diagnósticos clínicos de demencia frontotemporal. La concordancia global con Strong fue moderada (V de Cramér 0,479). [1]",
+          "La expansión C9orf72 se encontró enriquecida en el perfil grave (OR 2,61; IC 95 % 1,08–6,31). En un subgrupo longitudinal exploratorio, los pacientes normales según Strong pero alterados según el modelo presentaron mayores odds de pasar a una categoría anormal (OR 6,97). El resumen no facilita los denominadores longitudinales, la duración del seguimiento, el intervalo de confianza ni el riesgo absoluto de conversión; esa OR no es un multiplicador directo de la probabilidad individual. [1]"
+        ],
+        [
+          "Qué aporta respecto a estudios anteriores",
+          "Phukan y colaboradores evaluaron a 160 casos incidentes irlandeses y 110 controles emparejados. Encontraron demencia frontotemporal según los criterios de Neary en el 13,8 % de los casos y ausencia de anomalía cognitiva en el 46,9 %. [2] En el estudio multicéntrico ALS COSMOS de Murphy y colaboradores (274 pacientes), el instrumento ALS-CBS detectó rangos de alteración conductual o demencia conductual en el 30,6 % de las evaluaciones de conducta. [3] Ambos trabajos respaldan la heterogeneidad extramotora, pero difieren en instrumentos, umbrales y selección; no prueban los cuatro perfiles de Palumbo."
+        ],
+        [
+          "Qué falta y cómo encaja en la práctica",
+          "El análisis exploratorio depende de las variables elegidas, de la capacidad de realizar las pruebas pese a la discapacidad y de los datos aportados por familiares. Una correlación débil no demuestra independencia biológica. No se estimó el beneficio clínico de modificar decisiones a partir del modelo ni los posibles daños de reclasificar erróneamente. Faltan validación externa y evaluación prospectiva de utilidad.",
+          "El consenso de Strong contempla alteración cognitiva, conductual, combinada y demencia frontotemporal; exige controlar factores como la disartria, los déficits motores y el nivel educativo. [4] La guía EAN de 2024 reconoce la afectación extramotora y remite a publicaciones específicas para su diagnóstico y manejo; no ha validado este nuevo modelo. [5]"
+        ]
+      ],
+      "chart": {
+        "title": "Distribución de los perfiles latentes en la cohorte de ELA",
+        "rows": [
+          [
+            "Preservado",
+            33.2
+          ],
+          [
+            "Predominantemente cognitivo",
+            29.5
+          ],
+          [
+            "Predominantemente conductual",
+            24.6
+          ],
+          [
+            "Grave / frontotemporal",
+            12.7
+          ]
+        ],
+        "caption": "Palumbo y cols. [1], cohorte total de 777 personas. Proporciones del modelo publicadas en el resumen; no son prevalencias diagnósticas según Strong. El resumen no desglosa los recuentos por perfil."
+      },
+      "take": "Si los perfiles se reproducen en poblaciones independientes, evaluar por separado la cognición y la conducta podría mejorar la detección de problemas que condicionan la comunicación, la toma de decisiones y las necesidades de apoyo. El estudio no justifica sustituir los criterios diagnósticos vigentes, ni permite pronosticar una conversión individual a demencia.",
+      "refs": [
+        [
+          "1. Palumbo F y cols. The cognitive–behavioural architecture of amyotrophic lateral sclerosis. Brain, 2026",
+          "https://doi.org/10.1093/brain/awag444"
+        ],
+        [
+          "1. Brain, resumen del manuscrito aceptado (publicación electrónica, 26 de diciembre de 2026)",
+          "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag444/9286222?searchresult=1"
+        ],
+        [
+          "2. Phukan J y cols. The syndrome of cognitive impairment in amyotrophic lateral sclerosis: a population-based study. JNNP, 2012",
+          "https://pubmed.ncbi.nlm.nih.gov/21836033/"
+        ],
+        [
+          "3. Murphy J y cols. Cognitive-behavioral screening reveals prevalent impairment in a large multicenter ALS cohort. Neurology, 2016",
+          "https://pubmed.ncbi.nlm.nih.gov/26802094/"
+        ],
+        [
+          "4. Strong MJ y cols. ALS-FTSD: Revised diagnostic criteria. 2017",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7409990/"
+        ],
+        [
+          "5. Van Damme P y cols. EAN guideline on management of ALS, 2024",
+          "https://doi.org/10.1111/ene.16264"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-1734247",
+      "slug": "ontt-neuritis-optica-corticoides-recuperacion",
+      "kind": "clasico",
+      "topic": "Neurooftalmología",
+      "title": "ONTT: acelerar la recuperación visual no es lo mismo que mejorar el pronóstico",
+      "lead": "El ensayo de 1992 cambió el tratamiento de la neuritis óptica: la pauta intravenosa aceleró la recuperación, mientras que la prednisona oral a la dosis estudiada aumentó las recurrencias. El matiz decisivo es la dosis, no solo la vía.",
+      "byline": "New England Journal of Medicine · 27 feb 1992",
+      "access": "Resumen y extractos de métodos y resultados del ONTT en NEJM; resumen de seguimiento anual y síntesis de autores; métodos y resultados de Morrow en PMC; recomendaciones NICE NG220 sobre brotes de EM.",
+      "sections": [
+        [
+          "Una práctica que necesitaba un ensayo",
+          "La administración de corticoides para la neuritis óptica se apoyaba durante décadas en experiencia clínica y ensayos pequeños. El ONTT planteó si mejoraba el resultado visual final, si aceleraba la recuperación y qué riesgos tenía el tratamiento. [1]",
+          "En 15 centros estadounidenses se aleatorizaron 457 adultos de 18 a 46 años con neuritis óptica unilateral aguda de ocho días o menos de evolución. Se excluyeron episodios previos en el ojo afectado y enfermedades sistémicas causantes distintas de la esclerosis múltiple. Se asignaron 151 a metilprednisolona intravenosa de 1 g/día durante tres días seguida de prednisona oral de 1 mg/kg/día durante 11 días, 156 a prednisona oral de 1 mg/kg/día durante 14 días y 150 a placebo oral. Los pacientes del grupo intravenoso conocían la asignación; los evaluadores estuvieron enmascarados en la mayoría de las visitas. [1, 2]"
+        ],
+        [
+          "Velocidad frente a resultado final",
+          "Los desenlaces principales fueron campo visual y sensibilidad al contraste a seis meses. Agudeza visual y visión cromática fueron secundarios. Frente a placebo, el esquema intravenoso aceleró especialmente la recuperación campimétrica (p = 0,0001). A los seis meses hubo diferencias modestas en contraste (p = 0,026) y color (p = 0,033); el resultado campimétrico (p = 0,054) y la agudeza visual (p = 0,66) no alcanzaron el umbral convencional de significación. En los extractos consultados no se dispone de todos los tamaños de efecto e intervalos de las variables principales. [1]",
+          "A los seis meses se comunicó agudeza de 20/50 o peor en 9 (6,0 %), 11 (7,1 %) y 8 (5,3 %) pacientes de los grupos intravenoso, prednisona oral y placebo, respectivamente. Al año, el 94 %, 91 % y 95 % alcanzaban 20/40 o mejor, sin diferencias estadísticamente significativas frente a placebo en las cuatro medidas visuales. [1, 3] El resumen de seguimiento no da los denominadores evaluados por grupo al año."
+        ],
+        [
+          "La señal de recurrencia y otros daños",
+          "Durante los 6–24 meses de seguimiento se registraron nuevos episodios en 20 pacientes del grupo intravenoso, 42 del oral y 24 del placebo. Al dividir por el número asignado inicialmente, las proporciones descriptivas son 13,2 %, 26,9 % y 16,0 %, respectivamente; la diferencia oral frente a placebo es de 10,9 puntos porcentuales. El artículo publica porcentajes redondeados de 13 %, 27 % y 15 %; el último no coincide exactamente con el cociente 24/150. El gráfico usa los recuentos y denominadores de aleatorización, no estimaciones a un tiempo fijo. [1, 2]",
+          "El análisis de tiempo hasta recurrencia dio un riesgo relativo publicado de 1,79 para prednisona frente a placebo (IC 95 % 1,08–2,95) y 0,81 para el esquema intravenoso frente a placebo (0,45–1,47). En ambos brazos activos fueron más frecuentes los síntomas digestivos, las alteraciones del sueño y del ánimo. Dos acontecimientos graves en el grupo intravenoso, depresión aguda y pancreatitis, se resolvieron sin secuelas. [1]"
+        ],
+        [
+          "Por qué no se debe confundir dosis con vía",
+          "Morrow y colaboradores compararon tres días de metilprednisolona intravenosa a dosis de 1 g con prednisona oral bioequivalente de 1.250 mg en un ensayo canadiense con evaluación ciega. De 55 aleatorizados, se analizaron 45 (23 y 22). A seis meses, la latencia P100 mejoró 62,9 ms y 66,7 ms, respectivamente; la comparación no fue significativa (p = 0,07). Tampoco se detectaron diferencias significativas en agudeza visual. Se notificó al menos un efecto adverso en 11 y 14 participantes de los 43 con datos de seguridad. [4]",
+          "Este ensayo responde a una pregunta distinta de la del ONTT: compara exposiciones altas bioequivalentes, no prednisona oral a 1 mg/kg frente a pulsos intravenosos. Su reducido tamaño, las exclusiones tras aleatorización y las pérdidas de seguimiento limitan la precisión. No fue un ensayo diseñado para establecer equivalencia formal ni para estimar la recurrencia de forma robusta."
+        ],
+        [
+          "Aplicabilidad clínica actual",
+          "La neuritis óptica típica del ONTT no representa todas las causas actuales de neuropatía óptica inflamatoria. Los ensayos no caracterizaron sistemáticamente los anticuerpos AQP4-IgG y MOG-IgG, y los resultados no deben extrapolarse sin más a esos cuadros. En otro ámbito, la guía NICE NG220 para brotes de esclerosis múltiple contempla metilprednisolona oral a dosis altas y reserva la alternativa intravenosa para situaciones específicas; esa recomendación no es una guía universal para cualquier neuritis óptica. [5]"
+        ]
+      ],
+      "chart": {
+        "title": "Nuevos episodios de neuritis óptica durante el seguimiento",
+        "rows": [
+          [
+            "Esquema intravenoso · 20/151",
+            13.2
+          ],
+          [
+            "Prednisona oral 1 mg/kg · 42/156",
+            26.9
+          ],
+          [
+            "Placebo · 24/150",
+            16
+          ]
+        ],
+        "caption": "ONTT [1, 2]. Proporciones descriptivas recalculadas sobre aleatorizados; seguimiento variable de 6 a 24 meses. El original indica 15 % para placebo, mientras que 24/150 equivale a 16 %. No son riesgos de Kaplan-Meier a un plazo fijo."
+      },
+      "take": "En la neuritis óptica desmielinizante típica, el beneficio de los corticoides a dosis altas se relaciona principalmente con la rapidez de recuperación. La elección del tratamiento requiere aclarar la etiología, valorar la gravedad y el riesgo de efectos adversos. El ONTT no demuestra que toda pauta oral sea ineficaz, ni que todas las neuritis ópticas deban tratarse del mismo modo.",
+      "refs": [
+        [
+          "1. Beck RW y cols. A randomized, controlled trial of corticosteroids in the treatment of acute optic neuritis. NEJM, 1992",
+          "https://pubmed.ncbi.nlm.nih.gov/1734247/"
+        ],
+        [
+          "1. ONTT, extractos del original, métodos y resultados publicados en NEJM",
+          "https://www.nejm.org/doi/full/10.1056/NEJM199202273260901"
+        ],
+        [
+          "2. Beck RW y Gal RL. Treatment of Acute Optic Neuritis. Síntesis de los resultados del ONTT, 2008",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9353544/"
+        ],
+        [
+          "3. Beck y Cleary. Optic neuritis treatment trial. One-year follow-up results, 1993",
+          "https://pubmed.ncbi.nlm.nih.gov/8512477/"
+        ],
+        [
+          "4. Morrow SA y cols. Oral vs intravenous corticosteroids, ensayo aleatorizado. JAMA Neurol, 2018",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5885218/"
+        ],
+        [
+          "5. NICE NG220. Multiple sclerosis in adults: management. Apartado de tratamiento del brote",
+          "https://www.nice.org.uk/guidance/ng220/resources/multiple-sclerosis-in-adults-management-pdf-66143828948677#page=29"
+        ]
+      ]
+    },
+    {
+      "key": "curso-ean-liderazgo-2027-2029",
+      "slug": "ean-liderazgo-neurologia-2027-2029",
+      "kind": "formacion",
+      "topic": "Gestión clínica y liderazgo",
+      "title": "EAN Leadership Programme: formación en liderazgo neurológico 2027–2029",
+      "lead": "Convocatoria de la European Academy of Neurology para un programa de gestión de equipos, proyectos y transformación sanitaria de dos años. La solicitud está abierta hasta el 18 de enero de 2027.",
+      "byline": "European Academy of Neurology · edición 2027–2029",
+      "access": "Convocatoria oficial y currículo preliminar de la EAN consultados el 29 de diciembre de 2026.",
+      "status": "Solicitud abierta hasta el 18 de enero de 2027",
+      "cost": "3.500 €; con beca EAN, 900 € o 300 € según país",
+      "format": "Mixta · en línea y tres talleres presenciales",
+      "until": "2027-01-18",
+      "sections": [
+        [
+          "Destinatarios y calendario",
+          "Dirigido a neurólogos con experiencia previa en liderazgo de equipos u organizaciones que trabajen en países miembros institucionales plenos de la EAN. La edición prevé un máximo de 20 participantes, sin que ello confirme disponibilidad de plazas. Comienza el 11 de junio de 2027 en Gotemburgo, con encuentros adicionales el 16 de junio de 2028 en Róterdam y el 22 de junio de 2029 en Viena. El primer encuentro es obligatorio. [1, 2]"
+        ],
+        [
+          "Qué se aprende y cuánto tiempo requiere",
+          "El itinerario incorpora nueve talleres interactivos en línea (66 horas), tres talleres presenciales (17,5 horas), reuniones entre participantes y elaboración de un portafolio. Como novedad, incluye módulos de defensa de la neurología y sensibilización institucional durante 2028. El programa aborda dirección de proyectos, equipos, conflictos, calidad, riesgos e innovación digital. [1, 2]"
+        ],
+        [
+          "Precio y acreditación",
+          "La tarifa completa publicada es de 3.500 €. Si se obtiene la admisión y se dispone de la afiliación individual elegible, la ayuda EAN reduce el importe a 900 € para países de renta alta, o a 300 € para los otros grupos de renta contemplados. Viajes y alojamiento de los tres talleres corren a cargo del participante. Al completar los requisitos se expide el certificado CLEN de la EAN; no consta equivalencia a ECTS ni acreditación CFC. La documentación está en inglés; no se explicita formalmente el idioma de todas las sesiones. [1]"
+        ],
+        [
+          "Cómo solicitarla",
+          "El plazo oficial de esta edición es del 30 de noviembre de 2026 al 18 de enero de 2027. Se solicita un currículum que acredite experiencia en liderazgo y una carta de motivación con extensión máxima de una página y media. El formulario está accesible a miembros a través de MyEAN. La convocatoria figura abierta hoy; la admisión es por selección y no se ha verificado el número de solicitudes o plazas restantes. [1]"
+        ]
+      ],
+      "take": "Es una opción a considerar para profesionales que quieran combinar la neurología con liderazgo asistencial, organización de servicios o gestión de proyectos. No es un máster universitario ni un curso de actualización terapéutica. Antes de solicitarlo conviene comprobar la compatibilidad con el calendario de talleres y presupuestar los desplazamientos.",
+      "refs": [
+        [
+          "1. EAN Leadership Programme 2027–2029. Convocatoria, costes, requisitos y solicitud",
+          "https://www.ean.org/learn/career-development/leadership-programme"
+        ],
+        [
+          "2. EAN. Currículo preliminar oficial de la edición 2027–2029",
+          "https://www.ean.org/fileadmin/user_upload/ean/ean/learn/Career_development/EAN_Leadership_Programme_2027-2029_-_CURRICULUM_-_FV.pdf"
+        ]
+      ]
+    }
+  ]
+}
