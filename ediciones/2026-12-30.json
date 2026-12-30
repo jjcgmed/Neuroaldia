@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-30",
+  "posts": [
+    {
+      "key": "pmid-43240050",
+      "slug": "ictus-pediatrico-recuperacion-motora-cognitiva",
+      "kind": "novedad",
+      "topic": "Neuropediatría e ictus",
+      "title": "Tras un ictus pediátrico, la recuperación motora y cognitiva no siempre avanzan juntas",
+      "lead": "Una cohorte suiza de 167 menores muestra que, durante los primeros seis meses, la mejoría sensoriomotora puede coexistir con un empeoramiento cognitivo y conductual. ¿Qué significa para el seguimiento del niño que vuelve al colegio?",
+      "byline": "Neurology · 24 dic 2026 (publicación electrónica)",
+      "access": "Resumen de PubMed recuperado el 29 dic y listado de la revista. Ficha directa del artículo inaccesible; no se leyó texto completo. Resúmenes de los estudios de contraste y extracto del documento AHA/ASA.",
+      "sections": [
+        [
+          "Pregunta y diseño del estudio",
+          "Salzmann y colaboradores [1] investigaron si la discapacidad neurológica cambia de manera no lineal durante los dos primeros años tras un ictus arterial isquémico en la infancia y si esa trayectoria se asocia con la edad, la gravedad inicial y el volumen del infarto. Analizaron retrospectivamente datos recogidos prospectivamente en el registro neuropediátrico suizo entre 2000 y 2021.",
+          "Incluyeron 167 niños de 28 días a 16 años; la edad media fue de 6,58 años y el 39,5 % eran niñas. El desenlace principal fue la Pediatric Stroke Outcome Measure (PSOM), medida al alta, a los seis meses y a los dos años. Una puntuación mayor indica más alteración. La comparación es intrapaciente a lo largo del tiempo, no entre tratamientos asignados."
+        ],
+        [
+          "Resultados: dos trayectorias distintas",
+          "Del alta a los seis meses, el coeficiente estimado para la PSOM total fue −0,27 (IC 95 %: −0,41 a −0,14) y para el componente sensoriomotor, −0,31 (−0,39 a −0,23). En el subdominio cognitivo-conductual se observó un cambio en sentido contrario: β = 0,10 (0,03 a 0,18). [1]",
+          "Entre los seis meses y los dos años, los cambios medios estimados oscilaron entre −0,05 y 0,06 según el dominio, sin diferencias estadísticamente significativas (p entre 0,272 y 0,697). Esto no demuestra que todos los niños se estabilicen. La gravedad del ictus se asoció con la trayectoria (β = 0,10; IC 95 %: 0,08 a 0,12), al igual que el volumen de la lesión (β = 0,10; 0,08 a 0,12)."
+        ],
+        [
+          "Cómo interpretar esas magnitudes",
+          "Los coeficientes representan cambios o asociaciones en un modelo longitudinal de puntuaciones. No son porcentajes de niños recuperados ni riesgos relativos. El resumen no especifica el contraste completo, la escala exacta de cada predictor, los denominadores en cada visita ni el porcentaje que experimentó un cambio clínicamente relevante. No es posible estimar un riesgo individual, un efecto causal de la rehabilitación ni un número necesario a tratar. Tampoco se evaluó la seguridad de una intervención."
+        ],
+        [
+          "Contraste con los estudios cognitivos previos",
+          "Hajek y colaboradores [2] compararon 36 niños con ictus perinatal o infantil con 15 niños con asma: el grupo con ictus obtuvo peores resultados en control inhibitorio (d de Cohen = 0,68). Otra investigación [3], transversal, evaluó 52 supervivientes más de dos años después del ictus frente a 49 controles sanos y observó peor rendimiento cognitivo, con especial vulnerabilidad de quienes habían sufrido el ictus entre los 29 días y los seis años.",
+          "Ambos trabajos aportan evidencia de secuelas que una exploración motora puede pasar por alto; no replican directamente los cambios temporales de PSOM. El segundo excluyó a niños con dificultades graves que impedían realizar las pruebas; además, al proceder de Suiza, no se puede descartar solapamiento de muestras sin revisar los datos individuales y métodos completos."
+        ],
+        [
+          "Limitaciones y aplicación",
+          "El registro abarca más de veinte años, durante los que pudieron cambiar el diagnóstico y la rehabilitación. La heterogeneidad de edad y etiología, las pérdidas de seguimiento no cuantificadas en el resumen y el desarrollo normal pueden condicionar los resultados. El empeoramiento relativo a las exigencias propias de la edad no prueba pérdida de capacidades adquiridas ni nueva lesión cerebral. No se encontraron avisos de corrección o retractación en el registro bibliográfico disponible; la ficha editorial completa no pudo abrirse.",
+          "En una línea de evidencia diferente, la declaración científica AHA/ASA de 2019 [4] recomienda seguimiento prolongado y evaluación cognitivo-lingüística para anticipar necesidades educativas y de rehabilitación. La cohorte no compara calendarios de seguimiento ni valida una intervención concreta."
+        ]
+      ],
+      "take": "La recuperación de la marcha o del uso de una mano no basta para concluir que el niño se ha recuperado globalmente. Si mejora el componente motor pero aparecen dificultades de aprendizaje, atención o autorregulación al aumentar las demandas escolares, cobra importancia la evaluación neuropsicológica longitudinal. El estudio respalda considerar dominios por separado, no suspender rehabilitación a los seis meses ni predecir el pronóstico de un niño a partir de una media poblacional.",
+      "refs": [
+        [
+          "[1] Salzmann S y cols. Two-Year Neurologic Recovery Trajectory Following Pediatric Arterial Ischemic Stroke. Neurology. DOI 10.1212/WNL.0000000000218873",
+          "https://pubmed.ncbi.nlm.nih.gov/43240050/"
+        ],
+        [
+          "[1] Ficha bibliográfica DOI de Salzmann y cols.",
+          "https://doi.org/10.1212/WNL.0000000000218873"
+        ],
+        [
+          "[2] Hajek CA y cols. Cognitive outcomes following arterial ischemic stroke in infants and children. J Child Neurol, 2014.",
+          "https://pubmed.ncbi.nlm.nih.gov/23760990/"
+        ],
+        [
+          "[3] Effect of Age at Pediatric Stroke on Long-term Cognitive Outcome. Neurology, 2022.",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8865894/"
+        ],
+        [
+          "[4] AHA/ASA. Management of Stroke in Neonates and Children. Scientific statement, 2019.",
+          "https://doi.org/10.1161/STR.0000000000000183"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-15758009",
+      "slug": "stupp-glioblastoma-supervivencia-temozolomida",
+      "kind": "clasico",
+      "topic": "Neurooncología",
+      "title": "El ensayo de Stupp: de la mediana de supervivencia a los supervivientes a largo plazo",
+      "lead": "Añadir temozolomida a la radioterapia prolongó la supervivencia en el glioblastoma. Su impacto se entiende mejor al comparar la mediana con la proporción estimada de pacientes vivos a los dos y cinco años.",
+      "byline": "New England Journal of Medicine · 10 mar 2005",
+      "access": "Resumen y extracto de resultados de Stupp 2005; resumen de seguimiento 2009, resumen, apartados y tabla de seguridad de Perry 2017, tabla de recomendaciones ASCO-SNO 2025. Sin revisión de suplementos.",
+      "sections": [
+        [
+          "El problema clínico en 2005",
+          "La pregunta era si añadir un alquilante durante y después de la radioterapia postoperatoria podía mejorar la supervivencia global frente a la radioterapia sola. Stupp y colaboradores [1] aleatorizaron a 573 pacientes con glioblastoma de nuevo diagnóstico en 85 centros: 287 a radioterapia más temozolomida concomitante y seis ciclos adyuvantes, y 286 a radioterapia sola. En ambos grupos se utilizó radioterapia focal de 60 Gy en seis semanas.",
+          "La edad mediana era 56 años; el 84 % se había sometido a cirugía de reducción tumoral. La supervivencia global fue el desenlace principal y la mediana de seguimiento inicial, 28 meses."
+        ],
+        [
+          "La diferencia absoluta y la relativa",
+          "La mediana de supervivencia fue de 14,6 frente a 12,1 meses, diferencia de 2,5 meses entre medianas. El cociente de riesgos instantáneos de muerte (HR) no ajustado fue 0,63 (IC 95 %: 0,52–0,75). No equivale a una reducción de 37 puntos porcentuales en mortalidad ni implica ganar exactamente 2,5 meses por paciente. [1]",
+          "A los dos años, la supervivencia estimada fue del 26,5 % con la combinación y del 10,4 % con radioterapia sola: 16,1 puntos porcentuales de diferencia. Son estimaciones de supervivencia con censura, no simples proporciones de supervivientes entre los aleatorizados. En la fase concomitante se describió toxicidad hematológica grado 3 o 4 en el 7 % de quienes recibían la combinación. El resumen no aporta el IC de la diferencia absoluta ni el denominador de seguridad específico."
+        ],
+        [
+          "Cinco años después: persistencia del efecto",
+          "La prolongación del seguimiento [2] del mismo ensayo estimó supervivencias a cinco años del 9,8 % (IC 95 %: 6,4–14,0) con la combinación y 1,9 % (0,6–4,4) con radioterapia sola; diferencia absoluta de 7,9 puntos. Fallecieron 254 de 287 y 278 de 286 participantes, respectivamente; HR 0,60 (IC 95 %: 0,50–0,70).",
+          "El seguimiento apoya la persistencia del beneficio; no es una replicación independiente. La metilación del promotor de MGMT se relacionó con el beneficio, pero se determinó retrospectivamente en tejido de 206 pacientes, una submuestra de la población aleatorizada."
+        ],
+        [
+          "Una extensión a población mayor",
+          "Perry y colaboradores [3] aleatorizaron en 2017 a 562 pacientes de 65 años o más (281 por grupo) a radioterapia abreviada de 40 Gy en 15 fracciones con o sin temozolomida. La supervivencia mediana fue de 9,3 frente a 7,6 meses (HR 0,67; IC 95 %: 0,56–0,80).",
+          "En los 165 pacientes con MGMT metilado fue de 13,5 frente a 7,7 meses (HR 0,53; IC 95 %: 0,38–0,73). En 189 sin metilación, HR 0,75 (0,56–1,01). La prueba de interacción dio p = 0,08; la diferencia de significación entre subgrupos no demuestra por sí sola que uno carezca de beneficio. El ensayo no comparó directamente los dos esquemas radioterápicos.",
+          "El balance incluye daños: en la tabla de seguridad de Perry [3], hubo trombocitopenia grado 3–4 en 30 de 270 pacientes evaluados con combinación (11,1 %) frente a 1 de 257 (0,4 %) con radioterapia sola. La diferencia descriptiva es 10,7 puntos porcentuales; el análisis de seguridad utiliza denominadores distintos de los de la aleatorización."
+        ],
+        [
+          "Validez externa y recomendaciones actuales",
+          "El ensayo original precede a la clasificación molecular moderna, no incluyó mayores de 70 años y seleccionó pacientes en condiciones de someterse a tratamiento. La revisión central no siempre coincidió con el diagnóstico histológico local. Se desconoce la contribución relativa de la fase concomitante y la adyuvante porque se probaron juntas. No se identificaron avisos de retractación o corrección material en las búsquedas bibliográficas consultadas.",
+          "Como recomendación independiente de los ensayos, la actualización ASCO-SNO de 2025 [4] mantiene la radioquimioterapia concomitante y seis meses de temozolomida adyuvante para glioblastoma IDH no mutado grado 4 de la OMS. La radioterapia hipofraccionada con temozolomida figura como alternativa condicional cuando el balance del esquema largo puede ser desfavorable."
+        ]
+      ],
+      "chart": {
+        "title": "Supervivencia estimada a los dos años: ensayo de Stupp (2005)",
+        "rows": [
+          [
+            "Radioterapia + temozolomida",
+            26.5
+          ],
+          [
+            "Radioterapia sola",
+            10.4
+          ]
+        ],
+        "caption": "Stupp y cols. [1]. Estimaciones de supervivencia a 24 meses; 287 y 286 pacientes aleatorizados, respectivamente. Diferencia absoluta: 16,1 puntos porcentuales."
+      },
+      "take": "El valor histórico del ensayo es demostrar que un beneficio modesto en la mediana puede coexistir con una diferencia importante en supervivencia a plazos concretos. Hoy la interpretación requiere integrar diagnóstico molecular, estado funcional, edad, toxicidad y preferencias. Estos resultados no prueban que todo glioblastoma deba tratarse con un esquema idéntico ni que la temozolomida sea curativa.",
+      "refs": [
+        [
+          "[1] Stupp R y cols. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. NEJM, 2005.",
+          "https://pubmed.ncbi.nlm.nih.gov/15758009/"
+        ],
+        [
+          "[1] Publicación original de Stupp y cols. DOI 10.1056/NEJMoa043330.",
+          "https://doi.org/10.1056/NEJMoa043330"
+        ],
+        [
+          "[2] Stupp R y cols. Análisis a cinco años del ensayo EORTC-NCIC. Lancet Oncol, 2009.",
+          "https://pubmed.ncbi.nlm.nih.gov/19269895/"
+        ],
+        [
+          "[3] Perry JR y cols. Short-course radiation plus temozolomide in elderly patients with glioblastoma. NEJM, 2017.",
+          "https://pubmed.ncbi.nlm.nih.gov/28296618/"
+        ],
+        [
+          "[4] ASCO-SNO. Therapy for Diffuse Astrocytic and Oligodendroglial Tumors in Adults: Rapid Recommendation Update, 2025.",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12309703/"
+        ]
+      ]
+    },
+    {
+      "key": "curso-mds-es-visiting-trainee-2027",
+      "slug": "mds-becas-estancias-trastornos-movimiento-2027",
+      "kind": "formacion",
+      "topic": "Trastornos del movimiento",
+      "title": "Becas MDS para estancias en trastornos del movimiento: cierre el 5 de enero",
+      "lead": "La sección europea de la Movement Disorder Society financia estancias clínicas, investigadoras o de otros profesionales sanitarios en centros de otro país de la región. Es imprescindible disponer de aceptación del centro antes de presentar la candidatura.",
+      "byline": "MDS European Section · Convocatoria 2027",
+      "access": "Convocatoria oficial de la MDS-ES consultada el 30 de diciembre de 2026, con enlace a solicitud y plazo publicado.",
+      "status": "Solicitud abierta según convocatoria hasta el 5 de enero de 2027",
+      "cost": "Ayuda habitual: 1.100–2.200 USD/mes; gastos propios por confirmar",
+      "format": "Presencial · centro receptor en otro país de la región MDS-ES",
+      "until": "2027-01-05",
+      "sections": [
+        [
+          "Qué ofrece",
+          "Tres itinerarios: clínico, investigación y formación de otros profesionales de la salud. El programa cubre periodos de hasta seis meses. La ayuda mensual habitual oscila entre 1.100 y 2.200 dólares estadounidenses según destino y duración; no es una garantía de cobertura de todos los costes. [1]"
+        ],
+        [
+          "Requisitos y documentación",
+          "Se exige residir en la región europea de la MDS y ser miembro de la sociedad. La estancia debe realizarse fuera del país de residencia, dentro de dicha región, con aceptación previa del centro receptor. También se solicita una carta de respaldo del responsable actual; quedan excluidos quienes hayan obtenido previamente una Visiting Trainee Grant. La solicitud y los documentos deben estar en inglés y el solicitante ha de dominar la lengua del centro de destino. [1]"
+        ],
+        [
+          "Calendario y límites",
+          "El plazo oficial finaliza el 5 de enero de 2027. La estancia debe comenzar dentro de los seis meses siguientes a la aceptación de la beca y realizarse durante el año natural de concesión. Las fechas concretas se pactan con el centro. La ficha no especifica créditos académicos, edad máxima, matrícula de cursos, número de ayudas restantes ni importe exacto para cada destino. [1]"
+        ]
+      ],
+      "take": "Es una opción para adquirir competencias en diagnóstico y manejo de trastornos del movimiento o incorporarse a un proyecto de investigación. El paso limitante es obtener la aceptación del centro y reunir las cartas antes del 5 de enero. Conviene comprobar el presupuesto real de la estancia y la lengua de trabajo; la concesión no está garantizada.",
+      "refs": [
+        [
+          "[1] MDS-ES Visiting Trainee Grant Program: elegibilidad, financiación y solicitud.",
+          "https://www.movementdisorders.org/MDS/Regional-Sections/European-Section/ES-VTG-Program.htm"
+        ]
+      ]
+    },
+    {
+      "key": "curso-ectrims-summer-school-2027",
+      "slug": "ectrims-escuela-verano-patologia-esclerosis-multiple-2027",
+      "kind": "formacion",
+      "topic": "Neuroinmunología",
+      "title": "ECTRIMS Summer School 2027: de la neuropatología de la esclerosis múltiple a los biomarcadores",
+      "lead": "Tres días de formación en Nápoles para interpretar inflamación compartimentalizada, daño tisular y reparación en esclerosis múltiple, y relacionarlos con datos moleculares y de neuroimagen.",
+      "byline": "ECTRIMS · 21–23 jun 2027",
+      "access": "Convocatoria y programa científico oficial de ECTRIMS consultados el 30 de diciembre de 2026.",
+      "status": "Solicitudes del 17 de diciembre de 2026 al 20 de enero de 2027",
+      "cost": "No publicado en la documentación consultada",
+      "format": "Presencial · Nápoles (Italia)",
+      "until": "2027-01-20",
+      "sections": [
+        [
+          "Programa científico",
+          "El 21 de junio se estudian lesiones de sustancia blanca, gris y médula, barreras del SNC, activación inflamatoria, daño axonal y remielinización. El segundo día relaciona anatomía patológica y resonancia, con un taller práctico. El tercero aborda técnicas ómicas y traslado de los hallazgos moleculares al paciente. Algunas intervenciones todavía aparecen pendientes de confirmación. [2]"
+        ],
+        [
+          "Destinatarios y modalidad",
+          "ECTRIMS orienta la escuela a neurólogos en las primeras etapas de su trayectoria, especialistas en neuropatología, neurocientíficos e investigadores clínicos y básicos con conocimientos previos de esclerosis múltiple. Se celebra presencialmente del 21 al 23 de junio de 2027 en Nápoles. [1]"
+        ],
+        [
+          "Solicitud y datos pendientes",
+          "La convocatoria oficial indica que el plazo abrió el 17 de diciembre y termina el 20 de enero; el acceso a la candidatura se encuentra en la página de ECTRIMS. No figuran en las fuentes abiertas consultadas el coste final, ayudas de viaje, número de plazas disponibles ni créditos. El programa está redactado en inglés, pero no se ha localizado confirmación expresa del idioma exigido ni del recinto concreto. [1, 2]"
+        ]
+      ],
+      "take": "Especialmente pertinente para quienes quieran distinguir qué representa una señal de resonancia o un marcador molecular en términos de daño tisular, frente a qué utilidad clínica puede atribuirse. Antes de organizar el viaje, confirma la admisión, el coste y las posibles ayudas; no presupongas que el programa otorga créditos.",
+      "refs": [
+        [
+          "[1] ECTRIMS Summer Schools: convocatoria oficial 2027, fechas y formulario.",
+          "https://ectrims.eu/ongoing-educational-programmes/summer-schools-2/"
+        ],
+        [
+          "[2] ECTRIMS Summer School 2027: programa científico, versión de diciembre de 2026.",
+          "https://ectrims.eu/app/uploads/2026/12/ECTRIMS_Summer_School_2027_Scientific_Programme_07122026.pdf"
+        ]
+      ]
+    }
+  ]
+}
