@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-31",
+  "posts": [
+    {
+      "key": "10.1001/jamaneurol.2026.4884",
+      "slug": "alzheimer-aps2-tres-resultados-amiloide",
+      "kind": "novedad",
+      "topic": "Neurología cognitiva",
+      "title": "Alzheimer: por qué un resultado «probablemente positivo» no equivale a uno positivo",
+      "lead": "Un estudio de validación publicado el 28 de diciembre evalúa un algoritmo plasmático con dos umbrales en 2.950 personas con síntomas cognitivos. La zona intermedia y la probabilidad previa son esenciales para interpretar sus cifras.",
+      "byline": "Schindler y cols. · JAMA Neurology · 28 dic 2026",
+      "access": "Resumen y secciones de métodos, resultados (tablas 1–3), discusión y financiación del original. Resumen de Palmqvist 2024 y recomendaciones de la guía de 2025; no se revisaron suplementos.",
+      "sections": [
+        [
+          "La pregunta diagnóstica",
+          "¿Permite una prueba sanguínea distinguir la presencia de amiloide cerebral y aportar información a la entrevista, exploración y evaluación cognitiva? Schindler y colaboradores probaron la hipótesis con PrecivityAD2, un algoritmo que combina las proporciones plasmáticas Aβ42/Aβ40 y tau217 fosforilada/no fosforilada mediante espectrometría de masas. No se trata de un ensayo terapéutico. [1]"
+        ],
+        [
+          "Cómo se puso a prueba",
+          "Estudio transversal de precisión diagnóstica de seis cohortes de validación primaria en atención primaria, especializada e investigación. Se incluyeron 2.950 personas sintomáticas: 543 con deterioro subjetivo, 1.576 con deterioro cognitivo leve y 831 con demencia; 73,4 años de media. La referencia fue PET amiloide o biomarcadores de líquido cefalorraquídeo (LCR) armonizados como amiloide presente o ausente. El laboratorio ignoraba los resultados de referencia durante el análisis. Los umbrales del índice APS2 se fijaron antes del análisis en 27,5 y 66,5. El desenlace principal era la clasificación de amiloide en tres categorías. No hubo seguimiento de conversión a demencia. [1]"
+        ],
+        [
+          "Resultados: tres categorías y denominadores",
+          "La prevalencia de amiloide fue del 53,1 % (1.567/2.950). Con un resultado positivo, 1.071/1.136 tenían amiloide (VPP 94,3 %, IC95 % 92,8–95,5); con un resultado negativo, 1.166/1.268 no lo tenían (VPN 92,0 %, IC95 % 90,3–93,3). Los 546 resultados probablemente positivos (18,5 % de la muestra) tuvieron un VPP de 72,2 % (IC95 % 68,3–75,8). Es decir, aproximadamente uno de cada cuatro resultados de esa categoría no correspondía a amiloide según la referencia. [1]",
+          "Al excluir esos 546 resultados intermedios, la sensibilidad fue del 91,3 % (1.071/1.173; IC95 % 89,6–92,8) y la especificidad del 94,7 % (1.166/1.231; IC95 % 93,3–95,8). No son las prestaciones de una clasificación binaria aplicada a toda la cohorte. En la cohorte adicional de 395 personas, la prevalencia fue mayor (66,3 %) y el VPN disminuyó al 84,5 % (IC95 % 77,8–89,4), ilustrando la dependencia del contexto. [1]"
+        ],
+        [
+          "Del amiloide al diagnóstico etiológico",
+          "En un subgrupo de 1.194 personas, el diagnóstico de referencia de Alzheimer sintomático lo estableció un panel experto con PET o LCR y sin conocer el test sanguíneo. El VPP de la sospecha clínica sola fue 65,0 % (407/626; IC95 % 61,2–68,7), frente a 92,8 % (298/321; IC95 % 89,5–95,2) cuando también era positivo el análisis. Si la clínica apuntaba a otra etiología, el VPN fue 84,3 % (479/568; IC95 % 81,1–87,1), frente a 99,8 % (399/400; IC95 % 98,6–100) con test negativo. [1]",
+          "Las diferencias descriptivas son 27,8 y 15,5 puntos porcentuales, respectivamente, pero corresponden a subconjuntos concordantes, no a una ganancia global atribuible a la prueba en todos los pacientes. Un resultado discordante requiere interpretación. El diseño no mide retrasos diagnósticos evitados, ansiedad por resultados incorrectos ni desenlaces de salud."
+        ],
+        [
+          "Qué añade frente a 2024 y qué sesgos importan",
+          "Palmqvist y colaboradores habían estudiado APS2 en 1.213 pacientes sintomáticos suecos; en las muestras procesadas prospectivamente de atención primaria (n=208) el VPP fue 88 % (IC95 % 81–94) y el VPN 90 % (84–96). En atención especializada (n=398), ambos fueron 91 % (IC95 % 87–95). [2] El estudio nuevo amplía los contextos geográficos y evalúa explícitamente dos cortes. Ambos comparten investigadores y programas suecos; no deben considerarse replicaciones completamente independientes.",
+          "En el original de 2026, tres cuartas partes procedían de atención especializada. Faltaban datos de etnia y de gravedad objetiva de comorbilidades; los resultados no representan a población asintomática. Se combinaron referencias diagnósticas distintas. El fabricante financió parte del trabajo y sus empleados participaron en diseño, análisis y publicación. La validación externa independiente y los estudios que midan decisiones y consecuencias clínicas siguen siendo relevantes. No se identificaron avisos de corrección o retractación en los registros consultados a la fecha de edición."
+        ],
+        [
+          "Qué dice la guía y qué no",
+          "La guía de la Alzheimer's Association de 2025 propone, dentro de atención especializada de memoria y en deterioro objetivo, pruebas con sensibilidad ≥90 % y especificidad ≥75 % para cribado diagnóstico inicial; para sustituir PET o LCR exige ≥90 % en ambos parámetros. [3] Son recomendaciones condicionales dependientes de la prueba y del contexto. Los resultados determinados de Schindler superan esos valores puntuales, pero incluyen una zona intermedia excluida del cálculo. La guía no avala el cribado poblacional ni todos los ensayos comerciales."
+        ]
+      ],
+      "chart": {
+        "title": "Amiloide presente por categoría del análisis plasmático",
+        "rows": [
+          [
+            "Positivo · 1.071/1.136",
+            94.3
+          ],
+          [
+            "Probablemente positivo · 394/546",
+            72.2
+          ],
+          [
+            "Negativo · 102/1.268",
+            8
+          ]
+        ],
+        "caption": "Schindler y cols. [1], cohorte primaria de 2.950 personas. Las tres cifras usan como numerador la presencia de amiloide según PET o LCR; se calculan con los denominadores de cada categoría. Prevalencia global: 53,1 %."
+      },
+      "take": "Si este ensayo está disponible y validado en el circuito local, puede ayudar a seleccionar estudios confirmatorios en pacientes con síntomas, conservando el contexto clínico y una vía de resolución de resultados intermedios o discordantes. Detectar amiloide no demuestra por sí solo que sea responsable de los síntomas, no predice la progresión individual y no establece la elegibilidad para un tratamiento.",
+      "refs": [
+        [
+          "[1] Schindler SE y cols. Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology. JAMA Neurol, 2026",
+          "https://doi.org/10.1001/jamaneurol.2026.4884"
+        ],
+        [
+          "[1] Texto editorial del original y tablas",
+          "https://cdn.jamanetwork.com/article-minimal/2858438"
+        ],
+        [
+          "[2] Palmqvist S y cols. Blood Biomarkers to Detect Alzheimer Disease in Primary Care and Secondary Care. JAMA, 2024",
+          "https://pubmed.ncbi.nlm.nih.gov/39068545/"
+        ],
+        [
+          "[3] Alzheimer's Association. Guía de biomarcadores sanguíneos en atención especializada, 2025",
+          "https://pubmed.ncbi.nlm.nih.gov/40729527/"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-29122523",
+      "slug": "path-inmunoglobulina-subcutanea-pidc-mantenimiento",
+      "kind": "clasico",
+      "topic": "Neuromuscular",
+      "title": "PATH: de la inmunoglobulina intravenosa al mantenimiento subcutáneo en la PIDC",
+      "lead": "El ensayo PATH estableció que la inmunoglobulina subcutánea reduce las recaídas o retiradas frente a placebo en personas con polineuropatía desmielinizante inflamatoria crónica que ya habían respondido al tratamiento intravenoso.",
+      "byline": "van Schaik y cols. · Lancet Neurology · 6 nov 2017 (edición ene 2018)",
+      "access": "Resúmenes editorial y PubMed de PATH, ICE y extensión, protocolo de PATH, guía EAN/PNS y fe de erratas de julio de 2018. Registro de la corrección de diciembre de 2017, sin acceso a su texto completo.",
+      "sections": [
+        [
+          "La pregunta que quedaba por resolver",
+          "El ensayo ICE de 2008 había reforzado la eficacia de la inmunoglobulina intravenosa para la polineuropatía desmielinizante inflamatoria crónica (PIDC). El desafío era mantener el control de una enfermedad potencialmente incapacitante con una vía alternativa. PATH planteó que la inmunoglobulina subcutánea (IgSC) podría prevenir el empeoramiento frente a placebo en pacientes que ya respondían a inmunoglobulina intravenosa (IgIV). [1, 2]"
+        ],
+        [
+          "Una población seleccionada",
+          "Ensayo fase 3, aleatorizado y doble ciego en 69 centros. Incluyó 172 adultos con PIDC probable o definida y respuesta previa a IgIV, tras una fase destinada a confirmar dependencia y recuperar estabilidad. Se asignaron 57 a IgSC 0,2 g/kg semanal, 58 a 0,4 g/kg semanal y 57 a placebo. Se evaluó por intención de tratar, durante 24 semanas. El desenlace principal combinaba la recaída (deterioro en la escala de discapacidad INCAT ajustada) y el abandono por cualquier causa. [1, 3]",
+          "La fe de erratas de julio de 2018 aclara que dos participantes se aleatorizaron por error sin haber recuperado estabilidad y modifica el diagrama de flujo. PubMed también registra una corrección publicada en diciembre de 2017, cuyo texto íntegro no pudo consultarse. Las cifras siguientes coinciden en los resúmenes vigentes del editor y PubMed. [6, 7] No se identificó retractación en los registros revisados."
+        ],
+        [
+          "Cuánto cambió el riesgo",
+          "El desenlace compuesto ocurrió en 36/57 controles (63 %; IC95 % 50–74), 22/57 con la dosis menor (39 %; IC95 % 27–52) y 19/58 con la mayor (33 %; IC95 % 22–46). El ensayo comunicó reducciones absolutas de 25 puntos porcentuales (IC95 % 6–41) y 30 puntos (IC95 % 12–46) frente a placebo. [1]",
+          "Calculados a partir de los recuentos, los riesgos relativos crudos fueron 0,61 (IC95 % aproximado 0,42–0,90) y 0,52 (0,34–0,79), con intervalo logarítmico de Wald. Estos efectos corresponden al compuesto a 24 semanas, no a recaídas aisladas. La diferencia absoluta entre las dos dosis fue de 6 puntos (IC95 % −11 a 23). Eso no demuestra equivalencia entre ambas ni permite declarar superioridad de la mayor."
+        ],
+        [
+          "Daños y límites de la comparación",
+          "Los investigadores atribuyeron acontecimientos adversos al tratamiento en 10/57, 17/57 y 20/58 en los grupos placebo, dosis menor y mayor, respectivamente. Presentaron acontecimientos graves 1/57, 3/57 y 2/58, respectivamente; uno se consideró relacionado con la IgSC (reacción alérgica cutánea aguda). El tamaño es insuficiente para excluir daños raros. La financiación fue de CSL Behring. [1]",
+          "El placebo no es IgIV: el ensayo no responde si la vía subcutánea es no inferior a la intravenosa ni si ofrece beneficio como inducción en pacientes nunca tratados. La corrección de julio de 2018 explicita la necesidad de un diseño de no inferioridad para una comparación directa. [6]"
+        ],
+        [
+          "La extensión y las recomendaciones posteriores",
+          "Una extensión abierta de PATH siguió hasta 48 semanas a 82 participantes, de los que 66 completaron el estudio. Tras disminuir la dosis de 0,4 a 0,2 g/kg semanal, recayeron 27/53 y mejoraron 24/26 evaluados tras volver a la dosis mayor. [4] La selección de participantes, la falta de cegamiento y los cambios de dosis impiden interpretar esos datos como una comparación aleatorizada independiente; sugieren heterogeneidad de la necesidad de mantenimiento.",
+          "La guía EAN/PNS de 2021 recomienda IgIV o corticoides para iniciar el tratamiento en los perfiles contemplados e incluye IgIV, IgSC o corticoides como opciones de mantenimiento. [5] Es una recomendación posterior al ensayo, no una comparación directa entre todos los tratamientos. La corrección de 2022 de esta guía afecta a las tablas electrodiagnósticas. [8]"
+        ]
+      ],
+      "chart": {
+        "title": "Recaída o retirada por cualquier motivo a 24 semanas",
+        "rows": [
+          [
+            "Placebo · 36/57",
+            63
+          ],
+          [
+            "IgSC 0,2 g/kg/semana · 22/57",
+            39
+          ],
+          [
+            "IgSC 0,4 g/kg/semana · 19/58",
+            33
+          ]
+        ],
+        "caption": "PATH [1]. Porcentajes del desenlace compuesto por asignación original. No corresponden a recaídas aisladas. Escala de 0 a 100 %."
+      },
+      "take": "La contribución de PATH fue fundamentar una alternativa al mantenimiento intravenoso para pacientes seleccionados con respuesta a inmunoglobulina. La elección de vía requiere diagnóstico bien establecido, medidas objetivas de discapacidad, tolerancia y preferencias; este ensayo no permite sustituir despreocupadamente la IgIV en inducción ni identificar por sí solo la dosis óptima de cada paciente.",
+      "refs": [
+        [
+          "[1] Van Schaik IN y cols. PATH. Lancet Neurol 2018;17:35–46",
+          "https://pubmed.ncbi.nlm.nih.gov/29122523/"
+        ],
+        [
+          "[2] Hughes RAC y cols. ICE. Lancet Neurol, 2008 (resumen; registro con fe de erratas de 2008)",
+          "https://pubmed.ncbi.nlm.nih.gov/18178525/"
+        ],
+        [
+          "[3] Protocolo del ensayo PATH. Trials, 2016",
+          "https://pubmed.ncbi.nlm.nih.gov/27455854/"
+        ],
+        [
+          "[4] Van Schaik IN y cols. PATH extension study, 2019",
+          "https://pubmed.ncbi.nlm.nih.gov/31355323/"
+        ],
+        [
+          "[5] EAN/PNS. Guía de diagnóstico y tratamiento de PIDC, 2021",
+          "https://pubmed.ncbi.nlm.nih.gov/34085743/"
+        ],
+        [
+          "[6] Corrección de julio de 2018, texto del editor",
+          "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(18)30260-6/fulltext"
+        ],
+        [
+          "[7] Registro bibliográfico de la corrección de diciembre de 2017",
+          "https://pubmed.ncbi.nlm.nih.gov/29263001/"
+        ],
+        [
+          "[8] Corrección de la guía EAN/PNS de 2021, texto editorial",
+          "https://onlinelibrary.wiley.com/doi/full/10.1111/jns.12479"
+        ]
+      ]
+    },
+    {
+      "key": "curso-umh-neuropsicologia-demencias-8-2027",
+      "slug": "umh-curso-neuropsicologia-demencias-2027",
+      "kind": "formacion",
+      "topic": "Neurología cognitiva y neuropsicología",
+      "title": "UMH: curso en línea para repasar la evaluación cognitiva y funcional en demencias",
+      "lead": "La octava edición de este curso de invierno de la Universidad Miguel Hernández de Elche ofrece 25 horas de formación flexible y tiene abierta la matrícula para abril de 2027.",
+      "byline": "Universidad Miguel Hernández de Elche · 1–15 abr 2027",
+      "access": "Ficha académica, formulario de inscripción y catálogo oficial de cursos de invierno consultados el 31 de diciembre de 2026.",
+      "status": "Matrícula abierta; cierre el 31 de marzo de 2027 a las 00:00",
+      "cost": "35 €",
+      "format": "A distancia · 25 horas",
+      "until": "2027-03-31",
+      "sections": [
+        [
+          "Qué ofrece el curso",
+          "La octava edición de Neuropsicología en la Evaluación del Deterioro Cognitivo y Demencias pertenece a los cursos de invierno de la UMH. Su programa incluye envejecimiento cognitivo, tipos de demencia, valoración neuropsicológica, funcional y emocional, síntomas conductuales, intervenciones cognitivas y aspectos éticos. [1]"
+        ],
+        [
+          "A quién va dirigido y modalidad",
+          "No exige formación previa y admite a estudiantes de Psicología, disciplinas relacionadas y otras personas interesadas. La docencia se describe como asincrónica a través del campus virtual de la UMH. La ficha prevé una participación en el foro como actividad evaluable. La información se publica en castellano, pero no especifica formalmente el idioma de todo el material. La carga indicada es de 25 horas; no constan créditos ECTS ni acreditación específica de formación continuada sanitaria. No es un máster de neurología. [1]"
+        ],
+        [
+          "Fechas, matrícula y discrepancia",
+          "El formulario oficial y el catálogo señalan como fechas de docencia del 1 al 15 de abril de 2027 y como periodo de matrícula del 2 de noviembre de 2026 al 31 de marzo de 2027 a las 00:00. El catálogo consultado muestra disponibilidad, sin verificación de vacantes en tiempo real. La matrícula única en línea cuesta 35 euros. En cambio, un apartado interno de la ficha académica conserva las fechas de abril de 2026; el encabezado coincide con el formulario y el catálogo en 2027. Conviene confirmar el calendario docente antes de matricularse. Por la hora de cierre publicada, no se debe esperar al día 31. [1–3]"
+        ]
+      ],
+      "take": "Es una opción breve y asequible para revisar la valoración multidimensional del deterioro cognitivo. Puede ser útil como repaso interdisciplinar, no como formación avanzada en diagnóstico etiológico, interpretación de biomarcadores o neuropsicología clínica acreditada; el público general y las 25 horas delimitan su alcance.",
+      "refs": [
+        [
+          "[1] UMH: ficha académica de la octava edición (plan, precio y requisitos)",
+          "https://www.umh.es/contenido/PDI/%3Atit_fpo_18321/datos_es.html"
+        ],
+        [
+          "[2] UMH: formulario y calendario de inscripción",
+          "https://universite.umh.es/formate/inscripcion/18321/2026"
+        ],
+        [
+          "[3] Fórmate UMH: catálogo de cursos de invierno",
+          "https://formate.umh.es/cursos-de-invierno/"
+        ]
+      ]
+    }
+  ]
+}
