@@ -1,0 +1,183 @@
+{
+  "date": "2027-01-01",
+  "posts": [
+    {
+      "key": "pmid-43240051",
+      "slug": "aric-citoquinas-epilepsia-aparicion-tardia",
+      "kind": "novedad",
+      "topic": "Epilepsia",
+      "title": "Inflamación y epilepsia de aparición tardía: la diferencia entre asociación y predicción",
+      "lead": "En una cohorte comunitaria de personas mayores, la IL-6 se asoció con epilepsia ya existente, mientras que los resultados prospectivos de IL-18 fueron menos concluyentes. Importa distinguir el antes del después.",
+      "byline": "Ahmed y cols. · Neurology · 24 dic 2026 (publicación electrónica)",
+      "access": "Resumen de PubMed de Ahmed y cols. recuperado el 31/12/2026, título y fecha corroborados por Neurology; resumen de Seizure y sección parcial de métodos; recomendaciones diagnósticas NICE. Sin texto íntegro de ARIC.",
+      "sections": [
+        [
+          "¿Qué aporta medir la inflamación antes de la enfermedad?",
+          "Ahmed y colaboradores investigaron si dos citocinas proinflamatorias circulantes, IL-6 e IL-18, se asociaban con epilepsia prevalente y con su aparición posterior en la cohorte poblacional ARIC (Atherosclerosis Risk in Communities). La hipótesis es que la inflamación sistémica puede relacionarse con la epileptogénesis asociada al envejecimiento, en lugar de ser exclusivamente una consecuencia de las crisis. [1]"
+        ],
+        [
+          "Dos análisis, dos preguntas clínicas",
+          "Se incluyeron 5.671 participantes de edad media 75 años (DE 5,1), con un 58 % de mujeres. Las citocinas se midieron en plasma entre 2011 y 2013. El diagnóstico se identificó por códigos CIE-9/10. Se compararon los cuartiles de concentración con el cuartil inferior mediante regresión logística para epilepsia prevalente y modelos de Cox para epilepsia incidente. El seguimiento llegó hasta fin de 2023; mediana 10,8 años (rango intercuartílico 7,2–11,7). El ajuste incluyó edad, sexo, raza/centro, educación, hábitos, factores vasculares, ictus, estado cognitivo y APOE ε4. Los datos faltantes de covariables se imputaron. [1]",
+          "Había 133 casos prevalentes, 294 incidentes y 5.244 personas sin epilepsia. El recuento incidente representa el 5,3 % de los 5.538 participantes sin epilepsia al inicio; es una proporción observada, no una estimación del riesgo acumulado que tenga en cuenta censura y mortalidad. El resumen no presenta riesgos absolutos ajustados por cuartil ni un desenlace de capacidad predictiva."
+        ],
+        [
+          "IL-6: asociación transversal, no prospectiva",
+          "En el análisis de epilepsia ya existente, la OR ajustada del cuartil superior de IL-6 fue 1,81 (IC 95 % 1,06–3,08) frente al inferior. En los cuartiles segundo y tercero fue 1,42 (0,81–2,49) y 1,36 (0,78–2,38). IL-18 no se asoció a la prevalencia. En el análisis prospectivo no se observó asociación de IL-6 con nuevos diagnósticos. [1]",
+          "Estos resultados no demuestran que IL-6 aparezca exclusivamente después de las crisis. La asociación transversal admite causalidad inversa y factores de confusión, como enfermedades concomitantes. La ausencia de una asociación prospectiva detectable tampoco demuestra que la citocina carezca de papel biológico."
+        ],
+        [
+          "IL-18: señal prospectiva sin gradiente claro",
+          "Respecto al cuartil inferior, los HR ajustados de epilepsia incidente fueron 1,42 (IC 95 % 1,02–1,98) en el segundo, 1,39 (0,99–1,95) en el tercero y 1,28 (0,90–1,82) en el cuarto. Solo el intervalo del segundo excluye 1. Los estimadores no muestran un incremento ordenado con la concentración. El solapamiento de sus intervalos no autoriza a afirmar que los cuartiles superiores tengan un efecto distinto del segundo. [1]",
+          "El carácter observacional, la determinación plasmática basal, la posibilidad de errores de clasificación por códigos clínicos y la confusión residual limitan la inferencia. No se ha comprobado el ajuste por comparaciones múltiples ni la distribución de pérdidas o muertes por cuartil en el texto completo. No hubo intervención ni comparación de daños farmacológicos."
+        ],
+        [
+          "¿Es compatible con otros datos epidemiológicos?",
+          "Un trabajo de Seizure de 2024 estudió medidas inflamatorias derivadas del hemograma en UK Biobank: 497.291 participantes, 2.715 diagnósticos incidentes y seguimiento mediano de 12,43 años. El HR ajustado para el recuento monocitario fue 1,093 (IC 95 % 1,052–1,136), y para la razón neutrófilos/linfocitos, 1,062 (1,022–1,103). El recuento linfocitario presentó una asociación inversa, HR 0,889 (0,856–0,923). El 0,55 % desarrolló epilepsia durante el seguimiento observado. [2]",
+          "La cohorte británica es compatible con una asociación entre el entorno inflamatorio periférico y la aparición de epilepsia, pero no midió las mismas citocinas ni es una réplica de ARIC. No deben compararse directamente las magnitudes de HR de distintas exposiciones, edades y escalas. Los marcadores sanguíneos tampoco equivalen a una medida de neuroinflamación."
+        ],
+        [
+          "Lectura clínica frente a hipótesis de investigación",
+          "El registro bibliográfico recuperado para ARIC no enumeraba correcciones ni retractaciones; se corroboró la publicación como investigación original en la revista, aunque no fue posible abrir su ficha individual con la búsqueda web. La guía NICE sobre diagnóstico de epilepsia contempla historia clínica, EEG y neuroimagen según el caso; no propone IL-6 ni IL-18 para determinar el riesgo de desarrollar epilepsia. [5] Los datos justifican estudios de validación con mediciones repetidas, mejor definición de los casos y comparación con modelos clínicos."
+        ]
+      ],
+      "take": "Si una señal inflamatoria se confirma antes del diagnóstico, podría orientar investigación sobre epileptogénesis en la vejez. Los datos disponibles no establecen causalidad, un umbral de IL-18 o IL-6 aplicable en consulta, ni beneficio de reducir estas citocinas. No justifican incorporar su determinación sistemática ni iniciar tratamiento antiinflamatorio para prevenir epilepsia.",
+      "refs": [
+        [
+          "Ahmed D y cols. Associations of Interleukin-18 and Interleukin-6 With Epilepsy in the ARIC Study. Neurology. PMID 43240051",
+          "https://pubmed.ncbi.nlm.nih.gov/43240051/"
+        ],
+        [
+          "Cohorte UK Biobank. Association of blood count-derived immunoinflammatory makers and risk of epilepsy. Seizure, 2024. PMID 39433008",
+          "https://pubmed.ncbi.nlm.nih.gov/39433008/"
+        ],
+        [
+          "Neurology · listado de investigaciones recientes, corroboración del título y fecha",
+          "https://www.neurology.org/all-articles?ConceptID=501703&ConceptID=501771&pageSize=50&startPage="
+        ],
+        [
+          "Ahmed y cols. DOI de la publicación original",
+          "https://doi.org/10.1212/WNL.0000000000218921"
+        ],
+        [
+          "NICE. Epilepsies in children, young people and adults (NG217), recomendaciones diagnósticas",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK581165/"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-23803136",
+      "slug": "chance-point-doble-antiagregacion-ventana-temprana",
+      "kind": "clasico",
+      "topic": "Ictus",
+      "title": "CHANCE y POINT: por qué importa la duración de la doble antiagregación tras un ictus menor",
+      "lead": "El ensayo CHANCE encontró menos ictus a 90 días con una estrategia de doble antiagregación breve. POINT reforzó el beneficio isquémico, pero evidenció más hemorragias mayores con exposición más prolongada.",
+      "byline": "Wang y cols. · The New England Journal of Medicine · 26 jun 2013 (publicación electrónica)",
+      "access": "Resumen y tabla 2 de CHANCE; resumen de POINT; resumen y resultados del análisis conjunto corregido de JAMA Neurology; recomendación ESO de 2021. No se revisaron protocolos ni suplementos íntegros.",
+      "sections": [
+        [
+          "La primera fase del riesgo de recurrencia",
+          "Tras un ictus isquémico menor o un ataque isquémico transitorio (AIT) de alto riesgo, CHANCE planteó que una intensificación temprana de la inhibición plaquetaria podía prevenir recurrencias cuando son más frecuentes. Los ensayos previos de doble antiagregación a largo plazo no habían demostrado un balance favorable; la pregunta era distinta en la fase hiperaguda. [1]"
+        ],
+        [
+          "Un ensayo aleatorizado con exposición limitada",
+          "CHANCE fue un ensayo doble ciego y controlado con placebo en 114 centros chinos. Incluyó 5.170 pacientes dentro de las primeras 24 horas desde el ictus menor o AIT de alto riesgo. Se asignaron 2.584 a clopidogrel durante 90 días con aspirina los primeros 21, y 2.586 a aspirina durante 90 días con placebo. El desenlace principal era ictus isquémico o hemorrágico durante los 90 días, por intención de tratar. [1]"
+        ],
+        [
+          "Magnitud del beneficio y seguridad",
+          "Se registró ictus en 212 de 2.584 participantes (8,2 %) del grupo de combinación inicial y en 303 de 2.586 (11,7 %) del grupo de aspirina. HR 0,68 (IC 95 % 0,57–0,81). La reducción absoluta observada de 3,5 puntos porcentuales equivale aproximadamente a evitar 35 ictus por cada 1.000 pacientes tratados o a un número necesario a tratar de 29 durante 90 días. Estos cálculos descriptivos proceden de las proporciones publicadas, no de un intervalo absoluto ajustado. [1, 5]",
+          "Hubo hemorragia moderada o grave en 7 frente a 8 participantes, y ocho ictus hemorrágicos en cada grupo; para ictus hemorrágico, HR 1,01 (IC 95 % 0,38–2,70). La escasez de eventos hemorrágicos impide establecer equivalencia de seguridad. [1, 5]"
+        ],
+        [
+          "La confirmación internacional no fue idéntica",
+          "POINT aleatorizó a 4.881 pacientes en 269 centros internacionales; inició el tratamiento antes de 12 horas y mantuvo la combinación hasta 90 días, con una carga inicial de clopidogrel mayor que CHANCE. Su desenlace principal era compuesto: ictus isquémico, infarto de miocardio o muerte vascular isquémica. Ocurrió en 121 de 2.432 (5,0 %) frente a 160 de 2.449 (6,5 %), HR 0,75 (IC 95 % 0,59–0,95), diferencia absoluta de unos 1,5 puntos. [2]",
+          "La hemorragia mayor afectó a 23 de 2.432 (0,9 %) frente a 10 de 2.449 (0,4 %), HR 2,32 (IC 95 % 1,10–4,87). La diferencia absoluta es de aproximadamente medio punto. El ensayo se interrumpió prematuramente tras reclutar el 84 % de lo previsto porque el análisis de seguridad y eficacia mostraba beneficio isquémico y más hemorragias. [2]"
+        ],
+        [
+          "¿Dónde se concentra el beneficio?",
+          "El análisis conjunto de datos individuales de CHANCE y POINT encontró que en los primeros 21 días hubo eventos isquémicos mayores en 263 de 5.016 (5,2 %) frente a 391 de 5.035 (7,8 %), HR 0,66 (IC 95 % 0,56–0,77). Más allá del día 21 no se detectó una reducción adicional significativa. El artículo tuvo correcciones en 2019 y 2021; se han consultado los resultados de la versión editorial actualizada. [3]",
+          "Los ensayos difirieron en población, ventana terapéutica, carga y duración, y en el desenlace principal. La diferencia entre los resultados de seguridad no demuestra por sí sola cuál de esas variables explica el exceso hemorrágico. La comparación temporal conjunta apoya una estrategia breve, pero no es un ensayo aleatorizado de distintas duraciones."
+        ],
+        [
+          "Qué dice la recomendación europea",
+          "La recomendación de la European Stroke Organisation de 2021 distingue los ictus menores no cardioembólicos (NIHSS ≤ 3) y AIT de alto riesgo (ABCD2 ≥ 4) atendidos en las primeras 24 horas. En esa población recomienda 21 días de aspirina y clopidogrel seguidos de monoterapia, tras evaluación diagnóstica y del riesgo hemorrágico. [4] Es una recomendación de guía, no una extrapolación automática de CHANCE a cualquier ictus."
+        ]
+      ],
+      "chart": {
+        "title": "Ictus isquémico o hemorrágico durante 90 días en CHANCE",
+        "rows": [
+          [
+            "Clopidogrel más aspirina inicialmente · 212/2.584",
+            8.2
+          ],
+          [
+            "Aspirina · 303/2.586",
+            11.7
+          ]
+        ],
+        "caption": "CHANCE, tabla 2 [5]. Comparación del mismo desenlace en los dos grupos aleatorizados; porcentajes publicados."
+      },
+      "take": "CHANCE estableció la utilidad de la doble antiagregación temprana en una población seleccionada; POINT mostró que el beneficio debe ponderarse frente al sangrado. La evidencia posterior respalda limitar la exposición en escenarios concretos. Los ensayos no permiten extrapolarla sin evaluación a cuadros cardioembólicos, ictus de mayor gravedad, AIT de diagnóstico incierto ni a situaciones de elevado riesgo hemorrágico.",
+      "refs": [
+        [
+          "Wang Y y cols. CHANCE. Clopidogrel with aspirin in acute minor stroke or transient ischemic attack. NEJM 2013. PMID 23803136",
+          "https://pubmed.ncbi.nlm.nih.gov/23803136/"
+        ],
+        [
+          "Johnston SC y cols. POINT. Clopidogrel and Aspirin in Acute Ischemic Stroke and High-Risk TIA. NEJM 2018. PMID 29766750",
+          "https://pubmed.ncbi.nlm.nih.gov/29766750/"
+        ],
+        [
+          "Pan Y y cols. Análisis individual conjunto de CHANCE y POINT. JAMA Neurol 2019; versión corregida",
+          "https://jamanetwork.com/journals/jamaneurology/fullarticle/2748072?resultClick=1"
+        ],
+        [
+          "European Stroke Organisation. Recomendación de doble antiagregación breve, 2021",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8370083/"
+        ],
+        [
+          "CHANCE. Tabla 2 de eficacia y seguridad, artículo original",
+          "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1215340?articleTools=true#page=6"
+        ]
+      ]
+    },
+    {
+      "key": "curso-harvard-front-line-neurology-2027",
+      "slug": "harvard-front-line-neurology-2027",
+      "kind": "formacion",
+      "topic": "Neurología general",
+      "title": "Front Line Neurology 2027: actualización clínica transversal de Harvard en dos días",
+      "lead": "El programa aborda avances diagnósticos y terapéuticos de múltiples subespecialidades en sesiones a distancia en directo. La tarifa anticipada finaliza el 25 de enero y la inscripción anunciada el 27 de febrero.",
+      "byline": "Harvard Medical School · 26–27 feb 2027",
+      "access": "Ficha oficial, calendario, acreditación y tarifas consultados el 1 de enero de 2027.",
+      "status": "Inscripción disponible en la ficha; cierre anunciado el 27 de febrero de 2027",
+      "cost": "Médicos: 805/880 USD; residentes: 225/300 USD; gestión: 10 USD",
+      "format": "En línea en directo · horario de la costa este de EE. UU.",
+      "until": "2027-02-27",
+      "sections": [
+        [
+          "Contenido y destinatarios",
+          "La actividad de formación continuada Front Line Neurology: Advances and Innovations 2027 está organizada por Beth Israel Deaconess Medical Center y Spaulding Rehabilitation, con acreditación de Harvard Medical School. Se dirige a especialistas médicos, neurólogos comunitarios y otros profesionales sanitarios. El programa de dos días abarca epilepsia, enfermedad cerebrovascular, trastornos del movimiento, cefaleas, demencias, neuroinmunología, neurooncología y aplicaciones de IA, entre otros temas."
+        ],
+        [
+          "Modalidad, calendario e idioma",
+          "El curso está anunciado para los días 26 y 27 de febrero de 2027, con sesiones a distancia en directo y acceso a grabaciones durante 90 días tras finalizar. La agenda se publica en horario de la costa este de Estados Unidos. La cabecera también menciona modalidad presencial, pero no identifica claramente sede física; la participación en línea sí está descrita. El programa está publicado en inglés y se anuncian traducciones de vídeos a idiomas seleccionados sin especificar cuáles. No se puede garantizar traducción al castellano."
+        ],
+        [
+          "Cuotas y plazos",
+          "La matrícula anticipada para médicos es de 805 USD hasta el 25 de enero de 2027 y de 880 USD posteriormente. Para residentes y fellows son 225 y 300 USD, respectivamente. Se añade una comisión de gestión no reembolsable de 10 USD. La ficha muestra el acceso a inscripción y fecha límite el 27 de febrero de 2027. No se ha comprobado disponibilidad de plazas individuales."
+        ],
+        [
+          "Créditos y reconocimiento",
+          "La acreditación publicada para médicos es de hasta 17,50 créditos AMA PRA Category 1 Credits, sujetos al programa definitivo y a la participación. Para enfermería anuncia hasta 17,50 horas ANCC. Se requiere completar la evaluación y solicitar los créditos en los 60 días siguientes al fin del curso. No se trata de créditos universitarios ECTS y el reconocimiento específico en España debe verificarse por separado."
+        ]
+      ],
+      "take": "Esta opción puede ser útil para quien busque una puesta al día general concentrada, en lugar de un programa monográfico. Antes de decidir, conviene valorar coste, diferencias horarias, idioma y reconocimiento de los créditos. La fecha más relevante para la tarifa reducida es el 25 de enero.",
+      "refs": [
+        [
+          "Harvard Medical School · Front Line Neurology: Advances and Innovations 2027: programa, plazos, tarifas y acreditación",
+          "https://learn.hms.harvard.edu/programs/front-line-neurology-advances-and-innovations"
+        ]
+      ]
+    }
+  ]
+}
