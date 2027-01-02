@@ -1,0 +1,176 @@
+{
+  "date": "2027-01-02",
+  "posts": [
+    {
+      "key": "10.1093/brain/awag462",
+      "slug": "edad-biologica-cerebral-esclerosis-multiple",
+      "kind": "novedad",
+      "topic": "Esclerosis múltiple y biomarcadores",
+      "title": "Esclerosis múltiple: señales de envejecimiento cerebral antes del diagnóstico",
+      "lead": "Un estudio de Brain integra proteínas plasmáticas y resonancia magnética. La edad biológica estimada difiere entre casos y controles, incluso antes del diagnóstico; todavía no es una prueba de cribado.",
+      "byline": "Brain · 26 dic 2026 (publicación electrónica)",
+      "access": "Resumen del original de Hamitouche en Brain, manuscrito aceptado; resumen de Cole en PubMed, resumen de Brier en PMC y resumen de McDonald 2024. No revisión íntegra de los originales.",
+      "sections": [
+        [
+          "¿Qué mide la edad biológica?",
+          "La pregunta de Hamitouche y colaboradores es si la esclerosis múltiple se acompaña de una edad biológica estimada mayor de la esperada por la edad cronológica, también durante el periodo previo al diagnóstico. El supuesto es que distintas modalidades pueden captar dimensiones complementarias del deterioro. No se mide directamente el tiempo vivido por el cerebro ni se ensaya una intervención. [1]"
+        ],
+        [
+          "Cómo se construyó la comparación",
+          "Los modelos proteómicos se entrenaron con 2.919 proteínas plasmáticas de 40.467 participantes del UK Biobank sin esclerosis múltiple. Se estimó la edad global y la atribuida a 18 órganos, junto con la edad cerebral mediante RM y la longitud telomérica leucocitaria. La comparación principal del resumen enfrenta 451 casos a 4.510 controles emparejados por edad y sexo. Para explorar la fase prediagnóstica se modelaron las trayectorias de 111 casos incidentes. Se buscó replicación en una segunda cohorte (314 muestras, 213 personas) con datos antes y después del diagnóstico. [1]"
+        ],
+        [
+          "Magnitud y precisión",
+          "El exceso de edad asociado a la enfermedad en la estimación proteómica cerebral fue de 2,54 años (IC del 95 %: 2,05–3,02); en la estimación por RM, 3,51 años (IC del 95 %: 3,05–3,98). Ambas medidas se correlacionaron en los casos (r = 0,46) y no en los controles. La estimación proteómica se apartó de la de los controles aproximadamente 11 años antes del diagnóstico, incluso tras excluir NfL y GFAP; el hallazgo se reprodujo en la cohorte independiente. Son diferencias en años de un modelo, no tasas de incidencia ni riesgos relativos. [1]"
+        ],
+        [
+          "Qué añade a la evidencia previa",
+          "Cole y colaboradores estudiaron 3.565 RM de 1.204 personas con esclerosis múltiple o síndrome clínico aislado y 150 controles sanos (seguimiento medio: 3,41 y 1,97 años, respectivamente). La edad cerebral estimada excedía la cronológica en 10,3 años en los pacientes con esclerosis múltiple y en 4,3 en los controles. La edad cerebral basal se asoció con progresión de discapacidad (HR 1,02; IC del 95 % 1,01–1,03), aunque el volumen cerebral normalizado predijo mejor. [2] Brier y colaboradores observaron asimismo una asociación entre edad cerebral por RM y discapacidad posterior en una base longitudinal de más de 6.000 pacientes. [3] Las escalas y poblaciones difieren: no se pueden comparar directamente los años de exceso ni deducir superioridad de la proteómica."
+        ],
+        [
+          "Lectura crítica",
+          "Una señal media prediagnóstica no equivale a anticipar con precisión el diagnóstico de cada individuo. La fecha de diagnóstico tampoco equivale al comienzo biológico de la enfermedad. La selección de participantes, diferencias entre plataformas, comorbilidades y confusión por características de la población podrían limitar la generalización. Del resumen no se extraen la duración exacta del seguimiento pronóstico, los efectos relativos de mortalidad, el riesgo absoluto, un umbral diagnóstico ni las métricas de calibración. No hay un tratamiento asignado cuyo daño se pueda evaluar."
+        ],
+        [
+          "Distinción con los criterios diagnósticos",
+          "Los criterios McDonald revisados en 2024 y publicados en 2025 incorporan evidencia anatómica y biomarcadores específicos, entre ellos el nervio óptico como localización adicional y, en situaciones definidas, el signo de la vena central, las lesiones con borde paramagnético y las cadenas ligeras kappa libres en LCR. La edad estimada por proteómica es una línea de investigación distinta, no un criterio establecido en ese documento. [4]"
+        ]
+      ],
+      "take": "Si la señal se valida prospectivamente en poblaciones clínicas diversas y aporta información más allá de los biomarcadores y parámetros de RM convencionales, podría ayudar a estratificar el riesgo o seleccionar participantes para ensayos. El estudio no demuestra que acelerar el envejecimiento cause esclerosis múltiple, que modificar la edad estimada cambie el pronóstico ni que pueda utilizarse para cribar población asintomática.",
+      "refs": [
+        [
+          "Hamitouche D y cols. Brain, 2026. DOI del estudio original [1]",
+          "https://doi.org/10.1093/brain/awag462"
+        ],
+        [
+          "Cole JH y cols. Longitudinal Assessment of Multiple Sclerosis with the Brain-Age Paradigm. Ann Neurol, 2020 [2]",
+          "https://pubmed.ncbi.nlm.nih.gov/32285956/"
+        ],
+        [
+          "Brier MR y cols. Brain age predicts disability accumulation in multiple sclerosis. Ann Clin Transl Neurol, 2023 [3]",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10270248/"
+        ],
+        [
+          "Montalban X y cols. Revisión 2024 de los criterios McDonald, versión corregida. Lancet Neurol, 2025 [4]",
+          "https://www.sciencedirect.com/science/article/pii/S1474442225002704"
+        ],
+        [
+          "Hamitouche D y cols. Ficha editorial de Brain: resumen, fecha y DOI",
+          "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag462/9286195"
+        ]
+      ]
+    },
+    {
+      "key": "pmid-19996400",
+      "slug": "oxigeno-alto-flujo-cefalea-racimos",
+      "kind": "clasico",
+      "topic": "Cefaleas",
+      "title": "Oxígeno en la cefalea en racimos: un ensayo que midió la respuesta ataque a ataque",
+      "lead": "Cohen y colaboradores compararon oxígeno con aire en un ensayo cruzado. Su desenlace a los 15 minutos mostró una diferencia importante, pero no significa que el 78 % de los pacientes responda siempre.",
+      "byline": "JAMA · 9 dic 2009",
+      "access": "Resumen de Cohen en PubMed y apartados de métodos, resultados y tablas de la copia del original; resúmenes de Fogan, Dirkx y guía EAN en PubMed. Sin suplementos.",
+      "sections": [
+        [
+          "El problema clínico de 2009",
+          "En la cefalea en racimos una intervención aguda debe actuar con rapidez. Ya existían experiencia clínica y ensayos pequeños de oxígeno, pero Cohen, Burns y Goadsby plantearon una prueba más amplia de la hipótesis de que el oxígeno inhalado a alto flujo al inicio del ataque supera al aire administrado de la misma manera. [1]"
+        ],
+        [
+          "Un ensayo cruzado, no dos grupos independientes",
+          "En un centro londinense se aleatorizó a 109 adultos de 18 a 70 años al orden de las intervenciones. Cada participante debía tratar cuatro ataques de manera alterna, con oxígeno al 100 % a 12 L/min mediante mascarilla durante 15 minutos o aire a alto flujo como placebo, con doble enmascaramiento. De los aleatorizados, 76 recibieron tratamiento y proporcionaron datos analizables (57 con forma episódica y 19 con forma crónica). El desenlace primario fue ausencia de dolor a 15 minutos o, cuando no se disponía del diario, alivio suficiente referido por el paciente. [1]"
+        ],
+        [
+          "El efecto en cifras",
+          "El desenlace primario se alcanzó en el 78 % de 150 ataques tratados con oxígeno (IC del 95 %: 71–85 %) y el 20 % de 148 ataques tratados con aire (IC del 95 %: 14–26 %; p menor de 0,001). La resta de porcentajes publicados da 58 puntos porcentuales y el cociente descriptivo es 3,9. No debe calcularse un IC del cociente como si los 298 ataques fueran independientes: varios corresponden a una misma persona. El resumen no aporta el IC del efecto comparativo apareado. [1]"
+        ],
+        [
+          "Pérdidas y seguridad",
+          "Treinta y tres de los 109 aleatorizados no llegaron a recibir las intervenciones, entre otros motivos por terminar el periodo de racimos. La disponibilidad de diarios varió según el desenlace; el recurso al recuerdo del alivio introduce posible sesgo de información. En el ensayo no hubo efectos adversos graves atribuibles a los tratamientos; el seguimiento de efectos adversos se extendió hasta 24 horas tras cada ataque. No permite excluir daños infrecuentes ni valorar el uso crónico, y no evaluó prevención de nuevos ataques. [1]"
+        ],
+        [
+          "Qué ocurrió antes y después",
+          "En 1985 Fogan había comparado oxígeno a 6 L/min con aire en 19 varones de 20 a 50 años mediante un ensayo cruzado doble ciego. La puntuación media de alivio (escala de 0 a 3) fue 1,93 frente a 0,77, con errores estándar de 0,22 y 0,23, respectivamente. [2] En 2018 Dirkx y colaboradores compararon 7 con 12 L/min durante 14 días. De 98 participantes, solo 5 (27 ataques) cumplieron las condiciones del análisis primario, que resultó inconcluyente (p = 0,180); el análisis exploratorio obtuvo una OR de 0,73 (IC del 95 % 0,52–1,02) para ausencia de dolor con 12 frente a 7 L/min. [3] Este último ensayo no demuestra equivalencia entre flujos: compara dos intervenciones activas y tiene baja precisión."
+        ],
+        [
+          "De la evidencia a la guía",
+          "La guía EAN de 2023, elaborada mediante revisión sistemática y GRADE, recomienda con fuerza el oxígeno al 100 % con flujo de al menos 12 L/min durante 15 minutos como tratamiento agudo de la cefalea en racimos, y también reconoce el sumatriptán subcutáneo como alternativa aguda. [4] El estudio de Cohen no comparó directamente ambas estrategias ni investigó otros tipos de cefalea. La disponibilidad de un equipo adecuado y la seguridad del manejo de oxígeno son consideraciones asistenciales independientes del porcentaje de respuesta."
+        ]
+      ],
+      "chart": {
+        "title": "Respuesta clínica a los 15 minutos por ataque",
+        "rows": [
+          [
+            "Oxígeno · 150 ataques",
+            78
+          ],
+          [
+            "Aire · 148 ataques",
+            20
+          ]
+        ],
+        "caption": "Cohen y cols., JAMA 2009 [1]. Porcentajes publicados; ausencia de dolor o alivio suficiente cuando faltaba el diario. Son ataques, no pacientes independientes."
+      },
+      "take": "El estudio consolidó la evidencia para una opción de tratamiento agudo de la cefalea en racimos. La elección clínica debe tener en cuenta el diagnóstico, respuesta individual y acceso seguro al equipo, así como las recomendaciones vigentes. No prueba que cada persona responda en todos sus ataques ni que un flujo concreto sea superior a cualquier otro.",
+      "refs": [
+        [
+          "Cohen AS, Burns B, Goadsby PJ. High-flow oxygen for treatment of cluster headache: a randomized trial. JAMA, 2009 [1]",
+          "https://pubmed.ncbi.nlm.nih.gov/19996400/"
+        ],
+        [
+          "Fogan L. Ensayo de oxígeno frente a aire. Arch Neurol, 1985 [2]",
+          "https://pubmed.ncbi.nlm.nih.gov/3885921/"
+        ],
+        [
+          "Dirkx THT y cols. Ensayo cruzado de flujos diferentes. J Headache Pain, 2018 [3]",
+          "https://pubmed.ncbi.nlm.nih.gov/30306284/"
+        ],
+        [
+          "May A y cols. Guía de la EAN sobre tratamiento de la cefalea en racimos, 2023 [4]",
+          "https://pubmed.ncbi.nlm.nih.gov/37515405/"
+        ],
+        [
+          "Copia del artículo original de Cohen y cols. (métodos y resultados)",
+          "https://alcecluster.cefalea.it/images/pdf/1_hight.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "curso-ilae-europe-training-visits-2027",
+      "slug": "ilae-europa-estancias-formativas-epilepsia-2027",
+      "kind": "formacion",
+      "topic": "Epilepsia y formación clínica",
+      "title": "ILAE Europe: estancias formativas de dos a cuatro meses en epilepsia",
+      "lead": "La convocatoria 2027 admite solicitudes de formación clínica, investigación o docencia especializada en centros europeos de otro país. La primera revisión será el 1 de marzo.",
+      "byline": "ILAE Europe · convocatoria 2027",
+      "access": "Convocatoria oficial ILAE-Europe y sus condiciones de elegibilidad consultadas el 2 de enero de 2027.",
+      "status": "Solicitudes abiertas durante 2027; primera revisión el 1 de marzo",
+      "cost": "Ayuda de hasta 5.000 USD; no cubre necesariamente todos los costes",
+      "format": "Presencial · estancia de 2–4 meses en Europa",
+      "until": "2027-03-01",
+      "sections": [
+        [
+          "Tres modalidades",
+          "La vía clínica facilita aprender en consultas, unidades de monitorización, servicios de EEG y circuitos de diagnóstico o cirugía de la epilepsia. La modalidad investigadora exige un proyecto viable durante la estancia. La tercera permite a profesionales expertos realizar docencia y mentoría en otro centro. El programa contempla hasta dos ayudas anuales en total, no dos por cada categoría."
+        ],
+        [
+          "Requisitos y destino",
+          "Se requiere pertenecer al capítulo europeo de la ILAE durante al menos seis meses antes de solicitar la ayuda y haber acordado previamente un centro y supervisor en otro país de la región europea de la OMS. La vía clínica se orienta a profesionales en etapas iniciales, habitualmente en los primeros seis años de especialización o tras obtenerla recientemente. Se debe acreditar dominio suficiente del idioma de trabajo del centro o del inglés cuando este sea el idioma utilizado. Es una nueva estancia, no una ampliación de un puesto existente."
+        ],
+        [
+          "Financiación y calendario",
+          "Cada estancia puede recibir un máximo de 5.000 dólares estadounidenses como contribución a transporte, alojamiento y manutención. ILAE advierte que no necesariamente sufraga todos los gastos. No especifica tasas de matrícula ni créditos en las condiciones consultadas. Las fechas concretas dependen del centro y deben ajustarse al año de la convocatoria."
+        ],
+        [
+          "Cómo y cuándo solicitarla",
+          "El portal oficial indica que se aceptan solicitudes durante 2027 con revisiones el 1 de marzo y el 1 de octubre; prevé comunicar las decisiones dentro de los dos meses posteriores a cada revisión. La documentación incluye formulario con objetivos y actividades, CV y confirmación de apoyo del centro receptor. Este aviso se mantiene hasta la primera fecha de revisión: el 1 de marzo no es el cierre definitivo de la convocatoria. No se confirma disponibilidad de ayudas restantes. [1]"
+        ]
+      ],
+      "take": "Es una oportunidad formativa especialmente útil si se identifica un objetivo específico que no se pueda desarrollar en el centro de origen, por ejemplo adquirir experiencia en vídeo-EEG o en un circuito de evaluación prequirúrgica. Conviene acordar un plan concreto con el centro receptor y confirmar el presupuesto y condiciones antes de organizar la movilidad.",
+      "refs": [
+        [
+          "ILAE-Europe · Training Visit Programme 2027, bases y enlace oficial de solicitud [1]",
+          "https://www.ilae.org/regions-and-countries/regions/ilae-europe"
+        ]
+      ]
+    }
+  ]
+}
